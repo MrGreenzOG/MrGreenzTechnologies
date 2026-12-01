@@ -1,0 +1,1357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Greenz Technologies">
+<meta property="og:description" content="Promo videos, PSAs, websites and easy booking for New York City small businesses.">
+<title>Greenz Technologies</title>
+<meta name="description" content="Promo videos, PSAs, websites and AI booking assistants for Bronx and NYC local businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Unbounded:wght@400;600;800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a lit-up 3D city block as the hero, then a calm executive column of services, process, mission and booking — neon used only as signal. */
+:root{
+  --ink:#08205a;          /* page ground: royal night blue */
+  --forest:#1f8a5b;       /* brand forest green, brighter */
+  --panel:#10307a;        /* raised surfaces */
+  --line:#2c4f9e;         /* hairlines */
+  --text:#ffffff;         /* primary text */
+  --muted:#c3d2f2;        /* secondary text */
+  --gold:#ffc83d;         /* headline gold */
+  --orange:#ff8a1f;       /* headline orange */
+  --neon:#3dff9a;         /* neon green — primary signal */
+  --violet:#b47bff;       /* neon purple */
+  --cyan:#45d9ff;         /* neon blue */
+  --volt:#f3ff57;         /* neon yellow */
+  --f-display:"Unbounded","Arial Black",system-ui,sans-serif;
+  --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --r:14px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:calc(84px + env(safe-area-inset-top,0px))}
+#video,#process{padding-top:clamp(56px,7vw,96px)!important}
+body{background:var(--ink);color:var(--text);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+a{color:var(--neon)}
+:focus-visible{outline:2px solid var(--volt);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--neon)}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.08}
+h2{font-size:clamp(1.7rem,3.6vw,2.7rem);font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.06rem;font-weight:600}
+p{margin:0}
+
+/* NAV */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--ink) 78%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
+.mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(140deg,var(--forest),#0e3b2c);border:1px solid var(--neon);display:grid;place-items:center;font-family:var(--f-display);font-weight:800;color:var(--neon);font-size:.95rem;box-shadow:0 0 18px -4px var(--neon)}
+.brand b{font-family:var(--f-display);font-weight:600;font-size:.92rem;letter-spacing:.02em}
+.brand small{display:block;font-family:var(--f-mono);font-size:.6rem;color:var(--muted);letter-spacing:.2em}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.92rem}
+.nav ul a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-weight:700;font-family:var(--f-body);font-size:.95rem;padding:12px 22px;cursor:pointer;text-decoration:none;border:1px solid transparent;transition:transform .2s,box-shadow .2s}
+.btn-primary{background:var(--neon);color:#02160d;box-shadow:0 0 0 0 var(--neon)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 0 28px -4px var(--neon)}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--neon)}
+@media (max-width:820px){.nav ul{display:none}}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(120% 90% at 75% 20%,#0f5a3d 0%,#0e2f78 40%,var(--ink) 75%)}
+#city{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,color-mix(in srgb,var(--ink) 70%,transparent) 38%,transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;padding-block:clamp(72px,11vw,140px) clamp(150px,17vw,250px)}
+.hero .wrap.hl-wrap{padding-block:0 28px}
+@media (max-width:760px){.hero .wrap:not(.hl-wrap){padding-bottom:280px}.hero.hero::after{background:linear-gradient(180deg,rgba(8,32,90,.9) 0%,rgba(8,32,90,.6) 45%,transparent 70%)!important}}
+.hero h1{font-size:clamp(2.4rem,6.4vw,5.2rem);font-weight:800;letter-spacing:-.025em;max-width:13ch;margin-top:18px}
+.hero h1 .glow{color:var(--neon);text-shadow:0 0 24px color-mix(in srgb,var(--neon) 55%,transparent)}
+.hero .lede{max-width:52ch;color:var(--muted);font-size:clamp(1.02rem,1.5vw,1.18rem);margin-top:22px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.ticker{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:44px;font-family:var(--f-mono);font-size:.76rem;color:var(--muted);letter-spacing:.06em}
+.ticker span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.ticker span:nth-child(1)::before{background:var(--neon);box-shadow:0 0 8px var(--neon)}
+.ticker span:nth-child(2)::before{background:var(--violet);box-shadow:0 0 8px var(--violet)}
+.ticker span:nth-child(3)::before{background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+.ticker span:nth-child(4)::before{background:var(--volt);box-shadow:0 0 8px var(--volt)}
+
+section{padding-block:clamp(72px,9vw,120px)}
+.head{display:grid;gap:14px;max-width:720px;margin-bottom:48px}
+.head p{color:var(--muted);font-size:1.06rem}
+
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.svc{background:var(--panel);padding:30px 26px 32px;display:flex;flex-direction:column;gap:14px;min-width:0;position:relative;transition:background .3s}
+.svc:hover{background:#163a8c}
+.svc .ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:inset 0 -6px 12px rgba(0,0,0,.25),inset 0 6px 10px rgba(255,255,255,.35),0 8px 22px -6px rgba(0,0,0,.5);border:3px solid rgba(255,255,255,.85)}
+.svc .ic svg{width:28px;height:28px}
+.svc:nth-child(1) .ic{background:radial-gradient(circle at 35% 30%,#7dffbd,#14a86a 70%)} .svc:nth-child(2) .ic{background:radial-gradient(circle at 35% 30%,#ff9ac1,#d6246e 70%)} .svc:nth-child(3) .ic{background:radial-gradient(circle at 35% 30%,#8fd8ff,#1d6fe0 70%)} .svc:nth-child(4) .ic{background:radial-gradient(circle at 35% 30%,#ffe27a,#f08a12 70%)}
+.svc p{color:var(--muted);font-size:.95rem}
+.svc ul{margin:auto 0 0;padding:14px 0 0;list-style:none;border-top:1px dashed var(--line);font-family:var(--f-mono);font-size:.74rem;color:var(--muted);display:grid;gap:6px}
+@media (max-width:1000px){.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.services{grid-template-columns:1fr}}
+
+/* REEL STRIP */
+.reel{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+.frame{aspect-ratio:9/16;max-width:100%;max-height:560px;margin-inline:auto;border-radius:28px;border:1px solid var(--line);background:#0a2363;position:relative;overflow:hidden;box-shadow:0 30px 80px -30px #000,0 0 0 6px #163a8c}
+.frame canvas{width:100%;height:100%;display:block}
+.frame .rec{position:absolute;top:16px;left:16px;font-family:var(--f-mono);font-size:.68rem;color:var(--text);display:flex;gap:6px;align-items:center;letter-spacing:.1em}
+.frame .rec i{width:8px;height:8px;border-radius:50%;background:#ff4d6d;animation:blink 1.4s infinite}
+.frame .safe{position:absolute;inset:8% 7%;border:1px dashed color-mix(in srgb,var(--text) 22%,transparent);border-radius:8px;pointer-events:none}
+.frame .spec{position:absolute;bottom:16px;left:16px;right:16px;display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:.64rem;color:var(--muted)}
+@keyframes blink{50%{opacity:.2}}
+.specs{display:grid;gap:18px}
+.spec-row{display:grid;grid-template-columns:120px 1fr;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.spec-row dt{font-family:var(--f-mono);font-size:.74rem;color:var(--neon);letter-spacing:.08em;text-transform:uppercase;padding-top:3px}
+.spec-row dd{margin:0;color:var(--muted)}
+.spec-row dd b{color:var(--text);font-weight:600}
+@media (max-width:860px){.reel{grid-template-columns:1fr}.frame{max-height:480px}}
+
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{border-top:2px solid var(--line);padding-top:20px;display:grid;gap:10px;min-width:0;position:relative}
+.step::before{counter-increment:s;content:"Step " counter(s);font-family:var(--f-mono);font-size:.72rem;color:var(--neon);letter-spacing:.12em;text-transform:uppercase}
+.step::after{content:"";position:absolute;top:-2px;left:0;width:36px;height:2px;background:var(--neon);box-shadow:0 0 12px var(--neon)}
+.step p{color:var(--muted);font-size:.95rem}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* MISSION */
+.mission{background:linear-gradient(180deg,#0c2a6e,var(--ink));border-block:1px solid var(--line)}
+.mission-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px)}
+.statement{font-family:var(--f-display);font-weight:400;font-size:clamp(1.25rem,2.3vw,1.75rem);line-height:1.45;letter-spacing:-.005em}
+.statement em{font-style:normal;color:var(--neon)}
+.sig{margin-top:26px;font-family:var(--f-mono);font-size:.78rem;color:var(--muted)}
+.pledges{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.pledge{display:grid;grid-template-columns:30px 1fr;gap:14px;padding:18px 20px;border-bottom:1px solid var(--line);background:var(--panel)}
+.pledge:last-child{border-bottom:0}
+.pledge svg{color:var(--neon);margin-top:3px}
+.pledge b{display:block;font-weight:600;margin-bottom:2px}
+.pledge span{color:var(--muted);font-size:.92rem}
+@media (max-width:900px){.mission-grid{grid-template-columns:1fr}}
+
+/* BOOK */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.book-card{border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,4vw,40px);background:var(--panel);display:grid;gap:18px;align-content:start;min-width:0}
+.book-card.hot{background:linear-gradient(150deg,#1a6b56,#0b2766 70%);border-color:color-mix(in srgb,var(--neon) 45%,var(--line))}
+.contact-line{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--f-mono);font-size:.92rem;background:#0a2363;border:1px solid var(--line);border-radius:10px;padding:10px 12px;word-break:break-all}
+.copy{margin-left:auto;background:transparent;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 10px;font-family:var(--f-mono);font-size:.72rem;cursor:pointer}
+.copy:hover{border-color:var(--neon)}
+.small{font-size:.85rem;color:var(--muted)}
+@media (max-width:860px){.book{grid-template-columns:1fr}}
+
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding-block:40px 120px;color:var(--muted);font-size:.86rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:18px}
+footer button{background:none;border:0;color:var(--muted);font:inherit;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
+footer button:hover{color:var(--text)}
+
+/* LEGAL DIALOG */
+dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:18px;max-width:min(720px,calc(100vw - 32px));width:100%;padding:0}
+dialog::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(4px)}
+.dlg-in{padding:30px clamp(20px,4vw,36px);max-height:80vh;overflow:auto;display:grid;gap:14px}
+.dlg-in h3{font-size:1.3rem}
+.dlg-in h4{margin:10px 0 0;font-family:var(--f-mono);font-size:.78rem;color:var(--neon);letter-spacing:.1em;text-transform:uppercase}
+.dlg-in p,.dlg-in li{color:var(--muted);font-size:.95rem}
+.dlg-in ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.dlg-x{justify-self:end;margin-top:10px}
+
+/* BOT */
+.bot-launch{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid color-mix(in srgb,var(--neon) 50%,var(--line));border-radius:999px;padding:8px 18px 8px 8px;cursor:pointer;color:var(--text);font-family:var(--f-body);font-weight:600;box-shadow:0 12px 40px -10px #000,0 0 30px -12px var(--neon)}
+.bot-launch .say{font-size:.9rem}
+.orb{width:48px;height:48px;flex:none;position:relative}
+.orb svg{width:100%;height:100%;overflow:visible}
+.orb .ring{transform-origin:24px 24px;animation:spin 6s linear infinite}
+.orb .eye{transform-origin:center;transform-box:fill-box;animation:blinkEye 4.5s infinite}
+.orb .halo{transform-origin:24px 24px;animation:pulse 2.4s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blinkEye{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes pulse{50%{transform:scale(1.18);opacity:.25}}
+.orb.talking .mouth{animation:talk .35s ease-in-out infinite alternate}
+@keyframes talk{from{transform:scaleY(.4)}to{transform:scaleY(1.4)}}
+.orb .mouth{transform-origin:center;transform-box:fill-box}
+
+.bot{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:80;width:min(400px,calc(100vw - 24px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)));height:min(640px,calc(100dvh - 40px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px)));background:#0b2766;border:1px solid color-mix(in srgb,var(--neon) 35%,var(--line));border-radius:22px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 30px 90px -20px #000,0 0 50px -20px var(--neon);transform-origin:bottom right;animation:pop .35s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+.bot-top{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;border-bottom:1px solid var(--line);background:linear-gradient(120deg,#1a5a8a,#0b2766)}
+.bot-top .t{flex:1;min-width:0}
+.bot-top b{font-family:var(--f-display);font-size:.9rem;font-weight:600}
+.bot-top small{display:block;color:var(--muted);font-size:.74rem}
+.bot-top small::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--neon);margin-right:6px;box-shadow:0 0 6px var(--neon)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--muted);font-family:var(--f-mono);font-size:.7rem;padding:5px 9px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--neon);color:#02160d}
+.x{background:none;border:1px solid var(--line);color:var(--text);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem}
+.log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.msg{max-width:86%;padding:10px 14px;border-radius:16px;font-size:.93rem;line-height:1.5;white-space:pre-line;animation:rise .3s ease}
+@keyframes rise{from{transform:translateY(6px);opacity:0}}
+.msg.b{background:var(--panel);border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
+.msg.u{background:var(--forest);border:1px solid color-mix(in srgb,var(--neon) 35%,transparent);border-bottom-right-radius:4px;align-self:flex-end}
+.msg.sum{max-width:100%;background:#061c13;border:1px solid var(--neon);font-family:var(--f-mono);font-size:.8rem;white-space:pre-wrap}
+.typing{display:flex;gap:4px;padding:14px}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--neon);animation:bob 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bob{50%{transform:translateY(-5px);opacity:.4}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 10px}
+.chip{background:transparent;border:1px solid color-mix(in srgb,var(--neon) 45%,var(--line));color:var(--text);border-radius:999px;padding:7px 13px;font-size:.84rem;cursor:pointer;font-family:var(--f-body)}
+.chip:hover{background:color-mix(in srgb,var(--neon) 14%,transparent)}
+.inp{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.inp input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:11px 16px;font-size:16px;font-family:var(--f-body)}
+.inp button{background:var(--neon);color:#02160d;border:0;border-radius:50%;width:44px;height:44px;cursor:pointer;flex:none}
+.disc{font-size:.68rem;color:var(--muted);text-align:center;padding:0 12px 10px}
+
+/* ===== PERSONA PAGES ===== */
+.promise{margin-top:22px;font-family:var(--f-display);font-weight:600;font-size:clamp(1.1rem,2vw,1.45rem);color:var(--gold);max-width:30ch;text-wrap:balance}
+.hero .promise+.lede{margin-top:12px}
+.picker{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:26px;max-width:640px}
+.picker-label{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.pchip{color:var(--text);text-decoration:none;border:1px solid var(--line);background:rgba(8,32,90,.7);border-radius:999px;padding:8px 14px;font-size:.88rem;font-weight:600;transition:border-color .2s,background .2s}
+.pchip:hover{border-color:var(--neon)}
+.pchip[aria-current="true"]{background:var(--neon);color:#02160d;border-color:var(--neon)}
+.why-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.proof{display:grid;gap:10px;margin-top:22px}
+.proof div{display:grid;gap:2px;padding:12px 16px;border-left:2px solid var(--neon);background:rgba(18,50,128,.6)}
+.proof b{font-weight:700}.proof span{color:var(--muted);font-size:.92rem}
+.reasons{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:r}
+.reasons li{counter-increment:r;display:grid;grid-template-columns:52px 1fr;gap:16px;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);background:rgba(18,50,128,.72)}
+.reasons li::before{content:counter(r);font-family:"Bungee",var(--f-display);font-size:1.7rem;line-height:1;color:var(--gold)}
+.reasons b{display:block;font-size:1.05rem;margin-bottom:2px}
+.reasons span{color:var(--muted);font-size:.95rem}
+@media (max-width:900px){.why-grid{grid-template-columns:1fr}}
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pack{position:relative;display:flex;flex-direction:column;gap:12px;padding:28px 24px;border:1px solid var(--line);border-radius:var(--r);background:rgba(18,50,128,.75)}
+.pack h3{font-family:"Bungee",var(--f-display);font-weight:400;font-size:1.4rem}
+.pack .for{color:var(--neon);font-weight:600;margin-top:-6px}
+.pack ul{margin:0;padding-left:18px;display:grid;gap:6px;color:var(--muted);font-size:.94rem}
+.pack .price{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-family:var(--f-mono);font-size:.82rem;color:var(--text)}
+.pack .btn{justify-content:center}
+.pack .rec{display:none;position:absolute;top:-11px;left:20px;background:var(--volt);color:#02160d;font-family:var(--f-mono);font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.pack.is-rec{border-color:var(--neon);background:linear-gradient(160deg,rgba(24,110,82,.85),rgba(10,36,100,.8))}
+.pack.is-rec .rec{display:block}
+@media (max-width:900px){.packs{grid-template-columns:1fr}}
+.guarantee{display:flex;gap:16px;align-items:center;margin-top:22px;padding:18px 22px;border:1px dashed color-mix(in srgb,var(--neon) 55%,var(--line));border-radius:var(--r);background:rgba(8,32,90,.6)}
+.guarantee svg{color:var(--neon);flex:none}
+.guarantee b{display:block}.guarantee span{color:var(--muted)}
+
+/* ===== HERO HIGHLIGHTS BAR ===== */
+.hl-wrap{position:relative;z-index:2;padding-block:0 28px}
+.highlights{list-style:none;margin:0;padding:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;
+  background:rgba(8,32,90,.86);border:1px solid rgba(255,255,255,.16);border-radius:18px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 20px 50px -24px rgba(0,0,0,.7)}
+.highlights li{display:flex;align-items:center;gap:12px;padding:8px 10px;min-width:0;border-radius:12px}
+.highlights li+li{border-left:1px solid rgba(255,255,255,.10)}
+.hl-ic{width:42px;height:42px;flex:none;border-radius:50%;display:grid;place-items:center;color:#fff;background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--c) 55%,#fff),var(--c) 70%);border:2px solid rgba(255,255,255,.85);box-shadow:inset 0 -4px 8px rgba(0,0,0,.25)}
+.hl-ic svg{width:20px;height:20px}
+.highlights b{display:block;font-size:.95rem;line-height:1.2}
+.highlights small{display:block;color:var(--muted);font-size:.8rem;line-height:1.3;margin-top:2px}
+@media (max-width:1000px){.highlights{grid-template-columns:repeat(2,minmax(0,1fr))}.highlights li:nth-child(3){border-left:0}}
+@media (max-width:480px){.highlights{grid-template-columns:1fr}.highlights li+li{border-left:0;border-top:1px solid rgba(255,255,255,.10)}}
+
+/* ===== SHOP + PAY ===== */
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.product{display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid var(--line);border-radius:var(--r);background:rgba(18,50,128,.72)}
+.product .cover{aspect-ratio:3/4;max-width:100%;border-radius:10px;background:linear-gradient(150deg,#1f8a5b,#10307a 60%,#2f5fc8);display:grid;place-items:center;padding:18px;text-align:center;font-family:"Bungee",var(--f-display);font-size:1.05rem;line-height:1.2;color:#fff;border:1px solid rgba(255,255,255,.25)}
+.product h3{font-size:1.08rem}
+.product p{color:var(--muted);font-size:.94rem}
+.product .row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.product .price{font-family:"Bungee",var(--f-display);font-size:1.3rem;color:var(--gold)}
+.shop-empty{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:20px;padding:28px;border:1px dashed var(--line);border-radius:var(--r);background:rgba(8,32,90,.6)}
+.shop-empty .stack{display:flex;padding-right:24px;flex:none}
+.shop-empty .mini{width:56px;height:74px;border-radius:6px;background:linear-gradient(150deg,#1f8a5b,#2f5fc8);border:1px solid rgba(255,255,255,.3);margin-right:-14px;box-shadow:0 6px 16px -6px rgba(0,0,0,.5)}
+.shop-empty .mini:nth-child(2){background:linear-gradient(150deg,#ffc83d,#ff8a1f)}
+.shop-empty .mini:nth-child(3){background:linear-gradient(150deg,#b47bff,#d6246e)}
+.shop-empty div.t{min-width:0;flex:1 1 260px}
+.shop-empty b{display:block;font-size:1.1rem}
+.shop-empty span{color:var(--muted)}
+.paybox{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(24px,4vw,44px);border-radius:22px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:linear-gradient(140deg,rgba(24,110,82,.55),rgba(16,48,122,.85) 55%,rgba(47,95,200,.6))}
+.pay-copy{display:grid;gap:14px}
+.pay-copy p{color:var(--muted)}
+.pay-points{margin:0;padding-left:18px;display:grid;gap:6px;color:var(--text);font-size:.95rem}
+.mono{font-family:var(--f-mono);font-size:.88em;word-break:break-all}
+.pay-action{display:grid;gap:16px;justify-items:center;text-align:center}
+.pay-card{position:relative;width:min(300px,100%);aspect-ratio:1.586;max-width:100%;border-radius:16px;padding:18px;background:linear-gradient(135deg,#1f8a5b,#10307a 55%,#ff8a1f);border:1px solid rgba(255,255,255,.35);box-shadow:0 20px 40px -18px rgba(0,0,0,.6);display:grid;grid-template-rows:auto 1fr auto auto;text-align:left;color:#fff}
+.pay-card .chip{width:38px;height:28px;border-radius:6px;background:linear-gradient(135deg,#ffe27a,#c99a1e)}
+.pay-card .pc-brand{position:absolute;top:18px;right:18px;font-family:"Bungee",var(--f-display);font-size:.85rem}
+.pay-card .pc-num{font-family:var(--f-mono);letter-spacing:.12em;font-size:.95rem;align-self:end}
+.pay-card .pc-name{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.2em;opacity:.85;margin-top:6px}
+.pay-action .btn{min-width:200px;justify-content:center;font-size:1.05rem}
+.btn[aria-disabled="true"]{opacity:.55;cursor:not-allowed;animation:none}
+@media (max-width:860px){.paybox{grid-template-columns:1fr}}
+
+/* ===== ENERGY LAYER ===== */
+#flow{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
+main,footer{position:relative;z-index:1}
+main{overflow-x:clip}
+.hero{background:radial-gradient(120% 90% at 75% 20%,rgba(40,90,190,.5) 0%,rgba(14,52,130,.35) 40%,rgba(8,32,90,.15) 75%)!important}
+.hero::after{background:linear-gradient(90deg,rgba(8,32,90,.85) 0%,rgba(8,32,90,.45) 40%,transparent 72%)!important}
+.mission{background:linear-gradient(180deg,rgba(10,38,104,.7),rgba(8,32,90,.45))!important}
+h2{font-size:clamp(2rem,4.8vw,3.7rem)!important;font-weight:800;letter-spacing:-.02em}
+.hero h1{font-size:clamp(2.3rem,8vw,6.4rem)!important;max-width:none!important;line-height:1}
+.pop{background:linear-gradient(90deg,var(--gold),var(--orange),#ffe27a,var(--gold));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 8s linear infinite;filter:drop-shadow(0 2px 14px rgba(255,160,40,.35))}
+@keyframes sheen{to{background-position:300% 0}}
+.outline{color:transparent;-webkit-text-stroke:2px var(--text);text-shadow:0 0 30px rgba(69,217,255,.25)}
+.sign{font-family:"Bungee","Unbounded","Arial Black",sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(2.1rem,7.4vw,6rem)!important;line-height:1.04;cursor:pointer}
+.sign .w{display:inline-block;white-space:nowrap}
+.sign .ch{display:inline-block;color:#28483b;text-shadow:none}
+.sign .l1 .ch.on{color:#ffffff;text-shadow:0 0 1px #fff,0 0 8px rgba(69,217,255,.95),0 0 22px rgba(69,217,255,.6),0 0 48px rgba(69,217,255,.3)}
+.sign .l2 .ch.on{color:#7dffbd;text-shadow:0 0 1px #eafff3,0 0 8px rgba(61,255,154,1),0 0 24px rgba(61,255,154,.7),0 0 60px rgba(61,255,154,.4)}
+.sign .l2 .ch.on.v{color:#ffffff}
+@keyframes flick{0%,18%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.55}}
+/* kinetic marquee bands */
+.marquee{overflow:hidden;border-block:1px solid var(--line);background:rgba(8,32,90,.88);padding-block:16px}
+.marquee.tilt{transform:rotate(-1.6deg);width:110vw;margin-left:-5vw;background:var(--neon);border:0;margin-top:-6px}
+.track{display:flex;width:max-content;will-change:transform}
+
+.track span{font-family:"Bungee","Unbounded","Arial Black",sans-serif;font-weight:400;font-size:clamp(1.6rem,4.4vw,3.2rem);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap;padding-inline:.45em;color:var(--text)}
+.track span::after{content:"✦";margin-left:.9em;color:var(--volt);font-size:.6em;vertical-align:.3em}
+.track span.o{color:#7dffbd;text-shadow:0 0 1px #eafff3,0 0 10px rgba(61,255,154,.75),0 0 26px rgba(61,255,154,.35)}
+.marquee.tilt .track span{color:#02160d;font-size:clamp(1.2rem,3vw,2rem)}
+.marquee.tilt .track span::after{color:#02160d}
+.marquee.tilt .track span.o{color:#02160d;text-shadow:none;opacity:.72}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* service cards light up */
+.services{gap:14px!important;background:transparent!important;border:0!important;overflow:visible!important}
+.svc{background:rgba(18,50,128,.72)!important;border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:transform .3s,box-shadow .3s,border-color .3s!important}
+.svc:hover{transform:translateY(-6px)}
+.svc:nth-child(1):hover{border-color:var(--neon);box-shadow:0 0 40px -10px var(--neon)}
+.svc:nth-child(2):hover{border-color:var(--violet);box-shadow:0 0 40px -10px var(--violet)}
+.svc:nth-child(3):hover{border-color:var(--cyan);box-shadow:0 0 40px -10px var(--cyan)}
+.svc:nth-child(4):hover{border-color:var(--volt);box-shadow:0 0 40px -10px var(--volt)}
+.svc h3{font-size:1.2rem}
+.pledge,.book-card{background:rgba(18,50,128,.75)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.book-card.hot{background:linear-gradient(150deg,rgba(24,110,82,.85),rgba(10,36,100,.8) 70%)!important}
+.statement{font-size:clamp(1.35rem,2.6vw,2rem)!important}
+.btn-primary{animation:glowpulse 2.6s ease-in-out infinite}
+@keyframes glowpulse{50%{box-shadow:0 0 30px -2px var(--neon)}}
+/* beat player */
+.beat{position:fixed;left:calc(18px + env(safe-area-inset-left,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid color-mix(in srgb,var(--violet) 55%,var(--line));color:var(--text);border-radius:999px;padding:10px 16px;font-family:var(--f-body);font-weight:600;font-size:.88rem;cursor:pointer;box-shadow:0 12px 40px -10px #000,0 0 30px -12px var(--violet)}
+.eq{display:flex;gap:3px;align-items:flex-end;height:18px}
+.eq i{width:3px;height:6px;border-radius:2px;background:var(--violet)}
+.eq i:nth-child(2){background:var(--cyan)}.eq i:nth-child(3){background:var(--neon)}.eq i:nth-child(4){background:var(--volt)}
+.beat[aria-pressed="true"] .eq i{animation:eqb .5s ease-in-out infinite alternate}
+.beat[aria-pressed="true"] .eq i:nth-child(2){animation-delay:.12s}.beat[aria-pressed="true"] .eq i:nth-child(3){animation-delay:.24s}.beat[aria-pressed="true"] .eq i:nth-child(4){animation-delay:.36s}
+@keyframes eqb{to{height:18px}}
+@media (max-width:520px){.beat #beat-label,.bot-launch .say{display:none}.bot-launch{padding:6px}}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+
+
+<canvas id="flow" aria-hidden="true"></canvas>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Greenz Technologies home">
+      <span class="mark">G</span>
+      <span><b>Greenz</b><small>TECHNOLOGIES© · BX</small></span>
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#pay">Pay</a></li>
+      <li><a href="#mission">Mission</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#book">Book a consult</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0" aria-labelledby="h1">
+    <canvas id="city" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <span class="eyebrow" id="p-eyebrow">Bronx · NYC · Video + Web + Booking</span>
+      <h1 id="h1" class="sign" aria-label="We light up your block."><span class="l1" aria-hidden="true">We light up</span><br><span class="l2" aria-hidden="true">your block.</span></h1>
+      <p class="promise" id="p-promise">More customers through your door, starting this month.</p>
+      <p class="lede" id="p-lede">Promo videos, public service announcements, websites and easy booking for New York City small businesses. Built to bring more customers through your door, done with care for your neighborhood and the law.</p>
+      <div class="picker" role="group" aria-label="Show this page for my type of business">
+        <span class="picker-label">I run a</span>
+        <a class="pchip" href="#barbers" data-p="barbers">Barbershop or salon</a>
+        <a class="pchip" href="#food" data-p="food">Deli, bodega or restaurant</a>
+        <a class="pchip" href="#law" data-p="law">Law office</a>
+        <a class="pchip" href="#nonprofits" data-p="nonprofits">Nonprofit or school</a>
+        <a class="pchip" href="#startups" data-p="startups">New business</a>
+      </div>
+      <div class="ctas">
+        <button class="btn btn-primary" type="button" data-open-bot="book">Talk to Greenz, our assistant</button>
+        <a class="btn btn-ghost" href="#services">See what we build</a>
+      </div>
+    </div>
+    <div class="wrap hl-wrap">
+      <ul class="highlights" aria-label="Highlights">
+        <li><span class="hl-ic" style="--c:#14a86a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="m10.5 9.5 4 2.5-4 2.5z" fill="currentColor"/></svg></span><span><b>Vertical video</b><small>Reels, TikTok &amp; Shorts</small></span></li>
+        <li><span class="hl-ic" style="--c:#d6246e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c-1 4-4 7-7 8"/><path d="m13 21 4-9 4 9M14.5 18h5"/></svg></span><span><b>Bilingual</b><small>English &amp; Español</small></span></li>
+        <li><span class="hl-ic" style="--c:#1d6fe0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg></span><span><b>QR menus &amp; pages</b><small>Scan right at the counter</small></span></li>
+        <li><span class="hl-ic" style="--c:#f08a12"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13l2 2 4-4"/></svg></span><span><b>Written quote</b><small>Before any work begins</small></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track"><span>Promo Videos</span><span class="o">PSAs</span><span>Websites</span><span class="o">Automatic Easy Booking</span><span>New York City Made</span><span class="o">Se Habla Español</span></div></div>
+  <div class="marquee tilt rev" aria-hidden="true"><div class="track"><span>More customers</span><span class="o">More traffic</span><span>More bookings</span><span class="o">More buzz</span></div></div>
+
+  <section id="why" aria-labelledby="why-h">
+    <div class="wrap why-grid">
+      <div class="head" style="margin-bottom:0">
+        <span class="eyebrow" id="why-eyebrow">Why choose us</span>
+        <h2 id="why-h"><span id="why-title">7 reasons NYC small businesses</span> <span class="pop">choose Greenz Technologies.</span></h2>
+        <p id="why-sub">Straight answers to the question every owner asks: why you, and why now?</p>
+        <div class="proof">
+          <div><b>Bronx-based</b><span>We come to your shop. Walk-ins welcome.</span></div>
+          <div><b>Bilingual</b><span>Every page and video in English and Spanish.</span></div>
+          <div><b>Designer-led</b><span>Built by a founder with a professional design background.</span></div>
+        </div>
+      </div>
+      <ol class="reasons" id="reasons"></ol>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">What we build</span>
+        <h2 id="svc-h">Four tools that turn foot traffic into <span class="pop">regulars.</span></h2>
+        <p>Every package is made for a real storefront: barbershops, delis, bodegas, law offices, salons and the entrepreneurs who keep the Bronx moving.</p>
+      </div>
+      <div class="services">
+        <article class="svc">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3z"/></svg></div>
+          <h3>Promo videos</h3>
+          <p>Short, high-energy videos that show off your food, your cuts, your space and your people.</p>
+          <ul><li>15, 30, 60 &amp; 90-second cuts</li><li>Licensed music only</li><li>Captions for sound-off viewing</li></ul>
+        </article>
+        <article class="svc">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 8a5 5 0 0 1 0 8M19 5a9 9 0 0 1 0 14"/></svg></div>
+          <h3>PSAs</h3>
+          <p>Clear public service messages for nonprofits, schools and community groups, in English and Spanish.</p>
+          <ul><li>Script, voice &amp; on-screen text</li><li>Accessible captions</li><li>Fact-checked sources</li></ul>
+        </article>
+        <article class="svc">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div>
+          <h3>Websites &amp; landing pages</h3>
+          <p>Fast mobile pages with your menu, services, hours, reviews and a QR code customers can scan at the counter.</p>
+          <ul><li>Mobile-first, bilingual</li><li>WhatsApp &amp; Google Maps ready</li><li>Accessibility built in</li></ul>
+        </article>
+        <article class="svc">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="9" cy="11" r="1" fill="currentColor"/><circle cx="15" cy="11" r="1" fill="currentColor"/><path d="M9 15c1.5 1 4.5 1 6 0"/></svg></div>
+          <h3>AI booking assistants</h3>
+          <p>A friendly animated assistant on your site that answers questions and collects appointment requests around the clock.</p>
+          <ul><li>Discloses it is automated</li><li>Collects only what is needed</li><li>A person confirms every booking</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="video" style="padding-top:0" aria-labelledby="vid-h">
+    <div class="wrap reel">
+      <div class="specs">
+        <div class="head" style="margin-bottom:12px">
+          <span class="eyebrow">Made for the phone in your customer's hand</span>
+          <h2 id="vid-h">Shot vertical. <span class="pop">Cut to stop the scroll.</span></h2>
+        </div>
+        <dl class="specs" style="margin:0">
+          <div class="spec-row"><dt>Format</dt><dd><b>1080 × 1920, 9:16.</b> Text kept inside the safe zone so phone buttons never cover your name or address.</dd></div>
+          <div class="spec-row"><dt>Hook</dt><dd><b>The first 2 seconds</b> show the best thing you sell. That is where most viewers decide to stay.</dd></div>
+          <div class="spec-row"><dt>Call to action</dt><dd><b>Address, hours and a QR code</b> in the final frame, linked to your landing page or WhatsApp.</dd></div>
+          <div class="spec-row"><dt>Rights</dt><dd><b>Written consent</b> from anyone on camera and licensed music, so your video can run without takedowns.</dd></div>
+        </dl>
+      </div>
+      <div class="frame" aria-label="Animated preview of a vertical promo video frame">
+        <canvas id="reel" aria-hidden="true"></canvas>
+        <div class="safe"></div>
+        <div class="rec"><i></i>REC · 00:15</div>
+        <div class="spec"><span>1080×1920</span><span>30 FPS</span><span>CC ON</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" style="padding-top:0" aria-labelledby="pr-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">How it works</span>
+        <h2 id="pr-h">From a handshake to a <span class="pop">live launch.</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Free consult</h3><p>We visit your shop or talk by phone. You tell us your goals, your customers and your budget.</p></div>
+        <div class="step"><h3>Written quote</h3><p>You get a clear price, delivery date and what is included. Nothing starts until you sign off.</p></div>
+        <div class="step"><h3>Shoot &amp; build</h3><p>We film, edit and build. You review a draft and request changes before anything goes public.</p></div>
+        <div class="step"><h3>Launch &amp; grow</h3><p>Your video and page go live. Optional monthly care keeps your hours, menu and posts fresh.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages" style="padding-top:0" aria-labelledby="pk-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Packages</span>
+        <h2 id="pk-h">Pick a starting point. <span class="pop">We'll shape the rest.</span></h2>
+        <p>Every package starts with a free consult and a written quote, so you know the price before any work begins.</p>
+      </div>
+      <div class="packs">
+        <article class="pack" data-pack="spotlight">
+          <span class="rec">Recommended for you</span>
+          <h3>Spotlight</h3><p class="for">Get seen on social</p>
+          <ul><li>One 30-second vertical promo video</li><li>15-second and 6-second cuts for ads</li><li>Captions, licensed music, your logo</li><li>Ready for Reels, TikTok and Shorts</li></ul>
+          <p class="price">Custom quote</p>
+          <button class="btn btn-ghost" type="button" data-open-bot="book">Ask about Spotlight</button>
+        </article>
+        <article class="pack" data-pack="storefront">
+          <span class="rec">Recommended for you</span>
+          <h3>Storefront</h3><p class="for">Get found and chosen</p>
+          <ul><li>Mobile landing page or QR code menu</li><li>English and Spanish</li><li>Google Maps, hours and WhatsApp</li><li>Printed QR code for your counter</li></ul>
+          <p class="price">Custom quote</p>
+          <button class="btn btn-ghost" type="button" data-open-bot="book">Ask about Storefront</button>
+        </article>
+        <article class="pack" data-pack="block">
+          <span class="rec">Recommended for you</span>
+          <h3>Full Block</h3><p class="for">Video, page and bookings together</p>
+          <ul><li>Everything in Spotlight and Storefront</li><li>Automatic easy booking on your page</li><li>A page version for each type of customer you serve</li><li>Launch-day posting plan</li></ul>
+          <p class="price">Custom quote</p>
+          <button class="btn btn-ghost" type="button" data-open-bot="book">Ask about Full Block</button>
+        </article>
+      </div>
+      <div class="guarantee">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+        <div><b>Our promise to you</b><span>You see and approve every draft before anything goes public, and your first round of changes is included.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mission" class="mission" aria-labelledby="mi-h">
+    <div class="wrap mission-grid">
+      <div>
+        <span class="eyebrow">Our mission</span>
+        <h2 id="mi-h" style="margin:14px 0 26px">What we <span class="pop">stand on.</span></h2>
+        <p class="statement">Greenz Technologies© helps <em>Bronx and New York City small businesses</em> grow with honest video, accessible websites and responsible technologies. We tell the truth in every ad, protect every customer's information, respect every creator's rights and treat <em>every person who contacts us fairly</em>, in full compliance with federal, New York State and New York City law.</p>
+        <p class="sig">Jeorge "Mr Greenz" Lopez · Chief Operating Officer · Bronx, NY</p>
+      </div>
+      <div class="pledges" role="list">
+        <div class="pledge" role="listitem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg><div><b>Truth in advertising</b><span>No fake reviews, invented testimonials or claims a client can't back up. Paid partnerships are labeled.</span></div></div>
+        <div class="pledge" role="listitem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg><div><b>Privacy first</b><span>We collect only what is needed to reply, never sell personal information and protect it under New York's SHIELD Act.</span></div></div>
+        <div class="pledge" role="listitem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg><div><b>Consent before contact</b><span>We text or call only people who asked us to, and stop the moment they say so.</span></div></div>
+        <div class="pledge" role="listitem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg><div><b>Access for everyone</b><span>Captions, readable contrast and keyboard-friendly pages, built toward WCAG 2.1 AA.</span></div></div>
+        <div class="pledge" role="listitem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg><div><b>Honest AI</b><span>Our assistant says it is automated, gives no legal, medical or financial advice and hands off to a person.</span></div></div>
+        <div class="pledge" role="listitem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg><div><b>Respect for creators</b><span>Licensed music and images, signed releases from people on camera, and clear ownership in every contract.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop" aria-labelledby="shop-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Shop</span>
+        <h2 id="shop-h">Guides for owners who <span class="pop">do it themselves.</span></h2>
+        <p>Practical PDF guides you can download right after you buy. Checkout and delivery are handled securely by our store partner.</p>
+      </div>
+      <div class="shop-grid" id="shop-grid"></div>
+    </div>
+  </section>
+
+  <section id="pay" style="padding-top:0" aria-labelledby="pay-h">
+    <div class="wrap">
+      <div class="paybox">
+        <div class="pay-copy">
+          <span class="eyebrow">Payments</span>
+          <h2 id="pay-h">Pay your invoice or <span class="pop">deposit.</span></h2>
+          <p>Enter the amount on your invoice or quote and pay by card, Apple Pay or Google Pay on a secure checkout page. You'll get an email receipt right away.</p>
+          <ul class="pay-points">
+            <li>Secure checkout by Stripe. We never see or store your card number.</li>
+            <li>Use the amount on your written quote or invoice.</li>
+            <li>Questions about a charge? Email <span class="mono" id="pay-email"></span></li>
+          </ul>
+        </div>
+        <div class="pay-action">
+          <div class="pay-card" aria-hidden="true">
+            <span class="chip"></span>
+            <span class="pc-brand">Greenz</span>
+            <span class="pc-num">•••• •••• •••• 2026</span>
+            <span class="pc-name">SECURE CHECKOUT</span>
+          </div>
+          <a class="btn btn-primary" id="pay-btn" href="#pay" target="_blank" rel="noopener">Pay now</a>
+          <p class="small" id="pay-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" aria-labelledby="bk-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Get started</span>
+        <h2 id="bk-h">Let's put your business <span class="pop">on the map.</span></h2>
+      </div>
+      <div class="book">
+        <div class="book-card hot">
+          <h3 style="font-size:1.3rem">Request a consult with Greenz</h3>
+          <p class="small" style="color:var(--text);opacity:.85">Our assistant asks a few quick questions and prepares your request. Mr Greenz personally confirms every appointment by email or phone. Nothing is booked until you hear from him.</p>
+          <div><button class="btn btn-primary" type="button" data-open-bot="book">Start my request</button></div>
+        </div>
+        <div class="book-card">
+          <h3 style="font-size:1.3rem">Prefer email?</h3>
+          <div class="contact-line"><span id="email-text"></span><button class="copy" type="button" data-copy="email">Copy</button></div>
+          <p class="small">Serving the Bronx and all five boroughs. Se habla español.</p>
+          <p class="small">Please don't send passwords, Social Security numbers or bank details by email or chat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Greenz Technologies© · Bronx, New York<br><small>Music: "Gritty Boom Bap Rap Beat" by pwlpl, via Pixabay</small></span>
+    <nav aria-label="Legal">
+      <button type="button" data-legal="privacy">Privacy</button>
+      <button type="button" data-legal="terms">Terms</button>
+      <button type="button" data-legal="access">Accessibility</button>
+      <button type="button" data-legal="ai">AI disclosure</button>
+    </nav>
+  </div>
+</footer>
+
+<dialog id="legal" aria-labelledby="legal-h"><div class="dlg-in" id="legal-body"></div></dialog>
+
+<button class="beat" id="beat" type="button" aria-pressed="false" aria-label="Play or pause the background beat"><span class="eq"><i></i><i></i><i></i><i></i></span><span id="beat-label">Play the beat</span></button>
+
+<button class="bot-launch" id="launch" type="button" aria-label="Open the Greenz assistant">
+  <span class="orb" id="orb-small"></span><span class="say">Questions? Ask Greenz</span>
+</button>
+
+<div class="bot" id="bot" role="dialog" aria-label="Greenz assistant" hidden>
+  <div class="bot-top">
+    <span class="orb" id="orb-big"></span>
+    <div class="t"><b>Greenz</b><small id="status">Automated assistant · online</small></div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+    <button class="x" type="button" id="close" aria-label="Close assistant">✕</button>
+  </div>
+  <div class="log" id="log" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form class="inp" id="form" autocomplete="off">
+    <input id="msg" type="text" placeholder="Type a message…" aria-label="Message">
+    <button type="submit" aria-label="Send"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </form>
+  <p class="disc" id="disc">Automated assistant. Not legal, medical or financial advice.</p>
+</div>
+
+<script>
+/* ============ EDIT YOUR DETAILS HERE ============ */
+const CONFIG = {
+  business: "Greenz Technologies",
+  owner: "Jeorge Lopez (Mr Greenz)",
+  email: "MrGreenz@mrgreenztechnologies.com",
+  bookingUrl: "",                             // paste your Google Calendar booking-page link here when ready
+  payUrl: "",                                 // paste your Stripe Payment Link here (customer chooses the amount)
+  // PDF guides for the Shop. Add one line per guide; "url" is its Gumroad (or other store) link.
+  products: [
+    // { title: "Guide name", blurb: "One sentence on what it helps with.", price: "$19", url: "https://..." },
+  ],
+  area: "the Bronx and all five NYC boroughs"
+};
+/* ================================================ */
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.getElementById('email-text').textContent = CONFIG.email;
+
+function copyText(t, btn){
+  const done=()=>{const o=btn.textContent;btn.textContent='Copied';setTimeout(()=>btn.textContent=o,1600)};
+  try{navigator.clipboard.writeText(t).then(done).catch(()=>sel(btn))}catch(e){sel(btn)}
+}
+function sel(btn){const s=btn.parentElement.querySelector('span');if(!s)return;const r=document.createRange();r.selectNodeContents(s);const w=getSelection();w.removeAllRanges();w.addRange(r)}
+document.querySelector('[data-copy="email"]').addEventListener('click',e=>copyText(CONFIG.email,e.currentTarget));
+
+/* ---------- LIGHT-TRAIL BACKGROUND ---------- */
+(function(){
+  const cv=document.getElementById('flow');const c=cv.getContext('2d');
+  const cols=['61,255,154','69,217,255','180,123,255','243,255,87'];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W,H,dpr,streaks=[],frames=[];
+  function mkStreak(init){const dir=Math.random()<.5?1:-1;return{y:Math.random(),dir,x:init?Math.random():(dir>0?-.3:1.3),v:(.0006+Math.random()*.0016),len:.12+Math.random()*.3,w:.6+Math.random()*1.6,col:cols[Math.random()<.55?0:1+Math.floor(Math.random()*3)],a:.25+Math.random()*.45}}
+  function mkFrame(){return{x:Math.random(),y:Math.random(),vx:(Math.random()-.5)*.00012,vy:-.00008-Math.random()*.00012,s:.7+Math.random()*.7,p:Math.random(),col:cols[Math.floor(Math.random()*2)]}}
+  function size(){dpr=Math.min(devicePixelRatio,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;c.setTransform(dpr,0,0,dpr,0,0)}
+  addEventListener('resize',size);size();
+  const n=W<700?10:18;for(let i=0;i<n;i++)streaks.push(mkStreak(true));
+  for(let i=0;i<(W<700?3:6);i++)frames.push(mkFrame());
+  function rr(x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+  function draw(){
+    c.clearRect(0,0,W,H);
+    // video frames: thin 16:9 outlines with a play mark and a moving scrub bar
+    frames.forEach(f=>{
+      if(!reduce){f.x+=f.vx;f.y+=f.vy;f.p=(f.p+.0012)%1;if(f.y<-.2){Object.assign(f,mkFrame(),{y:1.15})}}
+      const w=150*f.s,h=w*9/16,x=f.x*W-w/2,y=f.y*H;
+      c.strokeStyle=`rgba(${f.col},.16)`;c.lineWidth=1;rr(x,y,w,h,8);c.stroke();
+      c.fillStyle=`rgba(${f.col},.18)`;c.beginPath();c.moveTo(x+w/2-7,y+h/2-9);c.lineTo(x+w/2+10,y+h/2);c.lineTo(x+w/2-7,y+h/2+9);c.closePath();c.fill();
+      c.fillStyle=`rgba(${f.col},.10)`;c.fillRect(x+10,y+h-12,w-20,2);
+      c.fillStyle=`rgba(${f.col},.35)`;c.fillRect(x+10,y+h-12,(w-20)*f.p,2);
+    });
+    // light trails like long-exposure traffic
+    streaks.forEach((s,i)=>{
+      if(!reduce)s.x+=s.v*s.dir;
+      if(s.dir>0&&s.x>1.4||s.dir<0&&s.x<-.4)streaks[i]=mkStreak(false);
+      const hx=s.x*W,tx=hx-s.dir*s.len*W,y=s.y*H;
+      const g=c.createLinearGradient(tx,y,hx,y);g.addColorStop(0,`rgba(${s.col},0)`);g.addColorStop(.85,`rgba(${s.col},${s.a})`);g.addColorStop(1,`rgba(255,255,255,${Math.min(1,s.a+.3)})`);
+      c.strokeStyle=g;c.lineCap='round';
+      c.globalAlpha=.25;c.lineWidth=s.w*5;c.beginPath();c.moveTo(tx,y);c.lineTo(hx,y);c.stroke();
+      c.globalAlpha=1;c.lineWidth=s.w;c.beginPath();c.moveTo(tx,y);c.lineTo(hx,y);c.stroke();
+    });
+    if(!reduce)requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+/* ---------- ONE PAGE PER CUSTOMER TYPE (mrgreenztechnologies.com/#barbers, #food, #law, #nonprofits, #startups) ---------- */
+(function(){
+  const P={
+    all:{eyebrow:"Bronx · NYC · Video + Web + Booking",
+      promise:"More customers through your door, starting this month.",
+      lede:"Promo videos, public service announcements, websites and easy booking for New York City small businesses. Built to bring more customers through your door, done with care for your neighborhood and the law.",
+      whyEyebrow:"Why choose us",whyTitle:"7 reasons NYC small businesses",whySub:"Straight answers to the question every owner asks: why you, and why now?",pack:"block",
+      reasons:[["Your customers are on their phones","Short vertical videos and mobile pages meet them where they already spend their time."],
+        ["One message never fits everyone","We make a page version for each type of customer you serve, so every visitor feels it was made for them."],
+        ["Bilingual from day one","English and Spanish, so you never lose a customer to a language gap."],
+        ["Bookings while you sleep","Automatic easy booking collects requests around the clock, and you confirm each one."],
+        ["Local and in person","We're Bronx-based. We come to your shop, film your real space and meet your real team."],
+        ["No surprise bills","A free consult and a written quote before any work starts."],
+        ["Done the right way","Licensed music, signed releases and honest claims, so your ads never get taken down."]]},
+    barbers:{eyebrow:"For barbershops & salons",
+      promise:"Keep every chair full, even on a slow Tuesday.",
+      lede:"Before-and-after transformation videos, a booking page clients can use at 2 a.m., and a QR code at every station. Built for the shops that keep the Bronx looking fresh.",
+      whyEyebrow:"For barbershops & salons",whyTitle:"7 reasons barbershops and salons",whySub:"Your work is visual. Your marketing should be too.",pack:"block",
+      reasons:[["Transformations sell themselves","A 15-second before-and-after shows your skill better than any sign in the window."],
+        ["Bookings at any hour","Clients request their barber, service and time from their phone, even after you close."],
+        ["Every barber gets the spotlight","Each barber can have their own section and video, so clients pick a favorite and come back."],
+        ["A clearer schedule","Clients pick their own time and you confirm it, so everyone knows who's coming."],
+        ["Shop vibe on camera","We capture the music, the talk and the energy that make people want to sit in your chair."],
+        ["Bilingual booking","English and Spanish, so every client can book with confidence."],
+        ["We film on your schedule","Early morning or slow afternoon. We work around your busy hours."]]},
+    food:{eyebrow:"For delis, bodegas & restaurants",
+      promise:"Make them hungry before they reach the corner.",
+      lede:"Sizzle videos of your best plates, a QR code menu that updates in minutes, and a page that sends orders to your WhatsApp. Made for the spots that feed the block.",
+      whyEyebrow:"For delis, bodegas & restaurants",whyTitle:"7 reasons delis and restaurants",whySub:"People decide what to eat with their eyes first.",pack:"storefront",
+      reasons:[["Food stops the scroll","A sizzling chopped cheese on screen pulls people in faster than any coupon."],
+        ["A menu that's never out of date","Change a price or add a special in minutes. No reprinting."],
+        ["Orders straight to WhatsApp","Customers tap once and their order reaches your phone."],
+        ["Found on Google Maps","Your hours, address and menu show up where hungry people search."],
+        ["Built for late-night cravings","Your page works at midnight when the grill is still going."],
+        ["English and Spanish menus","Every customer can read every item."],
+        ["Real food, real shop","We film your actual plates and your actual counter. No stock photos."]]},
+    law:{eyebrow:"For law offices & professional services",
+      promise:"Look as trusted online as you are in person.",
+      lede:"A clean, professional site, a short welcome video and easy consultation requests. Every word is yours to approve, written with New York attorney advertising rules in mind.",
+      whyEyebrow:"For law offices",whyTitle:"7 reasons law offices",whySub:"People choose the lawyer they trust within seconds.",pack:"storefront",
+      reasons:[["First impressions happen online","Many clients look you up before they ever call. Your site should earn their trust."],
+        ["A face behind the name","A short welcome video lets people meet you before they walk in."],
+        ["Consultation requests, organized","Visitors request a consultation with only the basics. Sensitive details wait for you."],
+        ["Careful with every claim","No guaranteed results and no invented reviews. You approve every word before it goes live."],
+        ["Bilingual practice, bilingual site","Reach Spanish-speaking clients in their own language."],
+        ["Privacy first","We collect as little as possible and never sell it."],
+        ["Built by people who know the Bronx","We understand the neighborhoods your clients come from."]]},
+    nonprofits:{eyebrow:"For nonprofits, schools & community groups",
+      promise:"Get the word out to the families who need it.",
+      lede:"Public service announcements, event videos and simple sign-up pages, in English and Spanish, so your message reaches every corner of the community.",
+      whyEyebrow:"For nonprofits & schools",whyTitle:"7 reasons nonprofits and schools",whySub:"Good programs only help the people who hear about them.",pack:"spotlight",
+      reasons:[["PSAs people actually watch","Short, clear, captioned messages that work with the sound off."],
+        ["Reach families in their language","English and Spanish versions of every video and page."],
+        ["Sign-ups made simple","One page and one QR code for events, workshops and resources."],
+        ["Fact-checked messages","Every PSA is built on sources you can point to."],
+        ["Accessible to everyone","Captions, readable contrast and pages that work with screen readers."],
+        ["We know community work","Our team works with Bronx families and schools every day."],
+        ["Respectful storytelling","Signed consent from everyone on camera, and care with every story."]]},
+    startups:{eyebrow:"For new businesses & entrepreneurs",
+      promise:"Launch looking like you've been here for years.",
+      lede:"Your first promo video, a sharp landing page and a booking or contact flow, all ready on launch day. Start strong without hiring a big agency.",
+      whyEyebrow:"For new businesses",whyTitle:"7 reasons new businesses",whySub:"You only launch once. Make it count.",pack:"block",
+      reasons:[["Look established from day one","A polished page and video build trust before you have a long track record."],
+        ["Test your message fast","We can make a page version for each type of customer and see which one brings the most calls."],
+        ["No big agency price tag","A small team, a clear scope and a written quote."],
+        ["Grow as you grow","Start with one video or one page and add more when you're ready."],
+        ["You own your work","Your page, your videos and your domain belong to you."],
+        ["Bilingual reach","Open your doors to English- and Spanish-speaking customers at once."],
+        ["Launch-day plan","We help you post, share and print your QR code so your opening gets noticed."]]}
+  };
+  const $=id=>document.getElementById(id);
+  function apply(key){
+    const d=P[key]||P.all;
+    $('p-eyebrow').textContent=d.eyebrow;$('p-promise').textContent=d.promise;$('p-lede').textContent=d.lede;
+    $('why-eyebrow').textContent=d.whyEyebrow;$('why-title').textContent=d.whyTitle;$('why-sub').textContent=d.whySub;
+    const ol=$('reasons');ol.innerHTML='';
+    d.reasons.forEach(([b,s])=>{const li=document.createElement('li');const w=document.createElement('div');const bb=document.createElement('b');bb.textContent=b;const ss=document.createElement('span');ss.textContent=s;w.append(bb,ss);li.append(w);ol.append(li)});
+    document.querySelectorAll('.pack').forEach(el=>el.classList.toggle('is-rec',el.dataset.pack===d.pack));
+    document.querySelectorAll('.pchip').forEach(el=>el.setAttribute('aria-current',el.dataset.p===key?'true':'false'));
+  }
+  const fromHash=()=>{const k=location.hash.slice(1);return P[k]&&k!=='all'?k:null};
+  let current=fromHash()||'all';apply(current);
+  addEventListener('hashchange',()=>{const k=fromHash();if(k){current=k;apply(k)}});   // section links like #services keep the current version
+  document.querySelectorAll('.pchip').forEach(a=>a.addEventListener('click',e=>{
+    e.preventDefault();const k=a.dataset.p;
+    if(k===current){current='all';apply('all');try{history.replaceState(null,'',location.pathname+location.search)}catch(_){};return}
+    current=k;apply(k);try{history.replaceState(null,'','#'+k)}catch(_){}
+  }));
+})();
+
+/* ---------- NEWS TICKER BANDS ---------- */
+(function(){
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const bands=[...document.querySelectorAll('.marquee .track')].map((tr,i)=>({tr,base:tr.innerHTML,speed:i?60:80,x:0,w:0}));
+  function build(){
+    bands.forEach(b=>{
+      b.tr.innerHTML=b.base;let set=b.base;
+      const one=b.tr.scrollWidth||1;const need=Math.ceil((b.tr.parentElement.clientWidth+200)/one);
+      set=b.base.repeat(Math.max(1,need));
+      b.tr.innerHTML=set+set;           // two identical halves = seamless loop
+      b.w=b.tr.scrollWidth/2;b.x=b.x%b.w;
+    });
+  }
+  build();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(build);
+  let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(build,150)});
+  let last=performance.now();
+  function frame(now){
+    const dt=Math.min(.05,(now-last)/1000);last=now;
+    if(!reduce)bands.forEach(b=>{b.x-=b.speed*dt;if(b.x<=-b.w)b.x+=b.w;b.tr.style.transform=`translate3d(${b.x}px,0,0)`});
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+/* ---------- NEON SIGN HEADLINE ---------- */
+(function(){
+  const h1=document.getElementById('h1');const chars=[];
+  h1.querySelectorAll('.l1,.l2').forEach(line=>{
+    const words=line.textContent.split(' ');line.textContent='';
+    words.forEach((w,wi)=>{const ws=document.createElement('span');ws.className='w';
+      [...w].forEach(c=>{const s=document.createElement('span');s.className='ch';s.textContent=c;ws.appendChild(s);chars.push(s)});
+      line.appendChild(ws);if(wi<words.length-1)line.appendChild(document.createTextNode(' '))});
+  });
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let timers=[];
+  function light(){
+    timers.forEach(clearTimeout);timers=[];
+    if(reduce){chars.forEach(c=>c.classList.add('on'));return}
+    chars.forEach(c=>c.classList.remove('on'));
+    chars.forEach((c,i)=>{const t=300+i*95;
+      [[0,1],[55,0],[110,1],[150,0],[230,1]].forEach(([d,on])=>timers.push(setTimeout(()=>c.classList.toggle('on',!!on),t+d)))});
+  }
+  light();
+  h1.addEventListener('click',light);
+  // a real neon buzz: one random letter stutters now and then
+  if(!reduce)setInterval(()=>{const c=chars[Math.floor(Math.random()*chars.length)];if(!c.classList.contains('on'))return;
+    [[0,0],[70,1],[130,0],[200,1]].forEach(([d,on])=>setTimeout(()=>c.classList.toggle('on',!!on),d))},2600);
+})();
+
+/* ---------- BACKGROUND MUSIC: "Gritty Boom Bap Rap Beat" by pwlpl via Pixabay (Pixabay Content License) ---------- */
+(function(){
+  // One beat, ever: shut down any player left over from an earlier copy of this page
+  try{if(window.__mgBeat)window.__mgBeat.kill()}catch(e){}
+  let bc=null;try{bc=new BroadcastChannel('mrgreenz-beat')}catch(e){}
+  const btn=document.getElementById('beat'),label=document.getElementById('beat-label');
+  let state='off',ac=null,gain=null,buf=null,src=null,loading=null;
+  function show(s){state=s;btn.setAttribute('aria-pressed',s==='on');label.textContent=s==='on'?'Pause the beat':s==='load'?'Loading the beat…':'Play the beat'}
+  function stop(){if(src){try{src.onended=null;src.stop()}catch(e){}try{src.disconnect()}catch(e){}src=null}}
+  function kill(){stop();if(ac){try{ac.close()}catch(e){}ac=null}buf=null;loading=null;show('off')}
+  window.__mgBeat={kill};
+  if(bc)bc.onmessage=e=>{if(e.data==='stop'&&state!=='off'){stop();show('off')}};   // another tab started: this one goes quiet
+  addEventListener('pagehide',kill);
+  function play(){
+    if(state!=='load')return;
+    stop();
+    src=ac.createBufferSource();src.buffer=buf;src.loop=true;src.connect(gain);src.start(0);
+    show('on');
+  }
+  btn.addEventListener('click',()=>{
+    if(state==='load')return;
+    if(state==='on'){stop();show('off');return}
+    try{
+      if(!ac){const AC=window.AudioContext||window.webkitAudioContext;ac=new AC();gain=ac.createGain();gain.gain.value=.75;gain.connect(ac.destination)}
+      if(ac.resume)ac.resume();
+    }catch(e){label.textContent='Sound unavailable';return}
+    if(bc)try{bc.postMessage('stop')}catch(e){}
+    show('load');
+    if(buf)return play();
+    if(!loading)loading=fetch('beat.mp3').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()})
+      .then(d=>new Promise((res,rej)=>ac.decodeAudioData(d,res,rej))).then(b=>{buf=b});
+    loading.then(play).catch(()=>{loading=null;label.textContent='Sound unavailable';setTimeout(()=>show('off'),2500)});
+  });
+})();
+
+/* ---------- NEW YORK SKYLINE (original animated illustration) ---------- */
+(function(){
+  const cv=document.getElementById('city');const c=cv.getContext('2d');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const NEON=['61,255,154','69,217,255','180,123,255','243,255,87','255,255,255'];
+  let W,H,dpr,GY,far,mid,front,stars=[],tw=[],fw=[],L={},mx=0,next=0,rnd,traffic=[],emerNext=6,emerType=0;
+  function seeded(s){return()=>{s=(s*16807)%2147483647;return s/2147483647}}
+  function layer(){const o=document.createElement('canvas');o.width=W*dpr;o.height=H*dpr;const g=o.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);return[o,g]}
+  function glowStroke(g,col,w,blur){g.save();g.strokeStyle=`rgba(${col},.95)`;g.lineWidth=w;g.shadowColor=`rgba(${col},.9)`;g.shadowBlur=blur;g.stroke();g.restore()}
+  function bodyFill(g,y0,y1){const gr=g.createLinearGradient(0,y0,0,y1);gr.addColorStop(0,'#16408f');gr.addColorStop(1,'#0a2363');g.fillStyle=gr;g.fill()}
+  function bands(g,x0,x1,y0,y1,step,col,a){g.save();g.clip();g.strokeStyle=`rgba(${col},${a})`;g.lineWidth=1;for(let y=y1;y>y0;y-=step){g.beginPath();g.moveTo(x0,y);g.lineTo(x1,y);g.stroke()}g.restore()}
+
+  // --- generic background towers with lit windows
+  function skylineLayer(g,maxH,minH,col,edge,seed,winA){
+    rnd=seeded(seed);let x=-20;
+    while(x<W+20){const w=18+rnd()*46,h=minH+rnd()*(maxH-minH);
+      g.fillStyle=col;g.fillRect(x,GY-h,w,h);
+      if(edge){g.strokeStyle=edge;g.lineWidth=1;g.strokeRect(x+.5,GY-h+.5,w-1,h)}
+      if(rnd()<.25){g.fillRect(x+w*.35,GY-h-h*.08,w*.3,h*.08)}
+      for(let wy=GY-h+6;wy<GY-4;wy+=7)for(let wx=x+4;wx<x+w-4;wx+=6){
+        if(rnd()<.22){const lit=rnd()<.7;const cc=lit?(rnd()<.8?'255,236,170':'61,255,154'):'69,217,255';
+          g.fillStyle=`rgba(${cc},${winA*(.4+rnd()*.6)})`;g.fillRect(wx,wy,2.2,3);if(rnd()<.06)tw.push([wx,wy,cc,rnd()*6])}}
+      x+=w+2+rnd()*6;}
+  }
+  // --- One World Trade Center: tapered faceted tower, parapet and spire
+  function wtc(g,x,h,w){
+    const pod=h*.07,bh=h*.68,yb=GY-pod,yt=yb-bh;
+    g.beginPath();g.rect(x-w*.56,yb,w*1.12,pod);bodyFill(g,yb,GY);glowStroke(g,'69,217,255',1.2,8);
+    g.beginPath();g.moveTo(x-w/2,yb);g.lineTo(x+w/2,yb);g.lineTo(x+w*.3,yt);g.lineTo(x-w*.3,yt);g.closePath();
+    const gr=g.createLinearGradient(x-w/2,0,x+w/2,0);gr.addColorStop(0,'#0b3a4a');gr.addColorStop(.5,'#123f5a');gr.addColorStop(.52,'#08202e');gr.addColorStop(1,'#051720');g.fillStyle=gr;g.fill();
+    g.save();g.clip();g.strokeStyle='rgba(180,230,255,.10)';for(let y=yb;y>yt;y-=4){g.beginPath();g.moveTo(x-w,y);g.lineTo(x+w,y);g.stroke()}g.restore();
+    g.beginPath();g.moveTo(x-w/2,yb);g.lineTo(x+w/2,yb);g.lineTo(x+w*.3,yt);g.lineTo(x-w*.3,yt);g.closePath();glowStroke(g,'69,217,255',2,18);
+    g.beginPath();g.moveTo(x-w/2,yb);g.lineTo(x,yt);g.lineTo(x+w/2,yb);g.moveTo(x-w*.3,yt);g.lineTo(x,yb);g.lineTo(x+w*.3,yt);
+    g.strokeStyle='rgba(69,217,255,.45)';g.lineWidth=1;g.stroke();
+    g.beginPath();g.rect(x-w*.3,yt-h*.015,w*.6,h*.015);bodyFill(g,yt-h*.02,yt);glowStroke(g,'69,217,255',1,6);
+    const sTop=yt-h*.25;g.beginPath();g.moveTo(x-w*.022,yt-h*.015);g.lineTo(x-w*.012,sTop);g.lineTo(x+w*.012,sTop);g.lineTo(x+w*.022,yt-h*.015);g.closePath();g.fillStyle='#cfe9f5';g.fill();
+    for(let k=1;k<4;k++){const yy=yt-h*.015-k*h*.05;g.fillStyle='rgba(255,255,255,.9)';g.fillRect(x-w*.03,yy,w*.06,1.5)}
+    L.beacon=[x,sTop];
+  }
+  // --- Empire State Building: setbacks, crown and mast
+  function esb(g,x,h,w){
+    const steps=[[1,.36],[.82,.56],[.64,.70],[.46,.79],[.34,.84],[.24,.885]];
+    let yPrev=GY;
+    steps.forEach(([sw,sh])=>{const y=GY-h*sh;g.beginPath();g.rect(x-w*sw/2,y,w*sw,yPrev-y);bodyFill(g,y,yPrev);
+      bands(g,x-w*sw/2,x+w*sw/2,y,yPrev,5,'255,236,170',.13);g.beginPath();g.rect(x-w*sw/2,y,w*sw,yPrev-y);glowStroke(g,'180,123,255',1.4,10);
+      g.save();g.beginPath();g.rect(x-w*sw/2,y,w*sw,yPrev-y);g.clip();g.strokeStyle='rgba(180,123,255,.25)';for(let vx=x-w*sw/2+4;vx<x+w*sw/2;vx+=5){g.beginPath();g.moveTo(vx,y);g.lineTo(vx,yPrev);g.stroke()}g.restore();
+      yPrev=y});
+    const mTop=GY-h*.95;g.beginPath();g.moveTo(x-w*.1,yPrev);g.lineTo(x-w*.06,mTop);g.lineTo(x+w*.06,mTop);g.lineTo(x+w*.1,yPrev);g.closePath();bodyFill(g,mTop,yPrev);glowStroke(g,'180,123,255',1.2,8);
+    g.beginPath();g.moveTo(x-1.2,mTop);g.lineTo(x,GY-h);g.lineTo(x+1.2,mTop);g.fillStyle='#e9f5ee';g.fill();
+    L.esb=[x,GY-h*.86,w*.5,h*.1];
+  }
+  // --- Chrysler Building: terraced arch crown and needle
+  function chrysler(g,x,h,w){
+    const y1=GY-h*.6;g.beginPath();g.rect(x-w/2,y1,w,GY-y1);bodyFill(g,y1,GY);bands(g,x-w/2,x+w/2,y1,GY,5,'255,236,170',.12);g.beginPath();g.rect(x-w/2,y1,w,GY-y1);glowStroke(g,'61,255,154',1.4,10);
+    const y2=GY-h*.67;g.beginPath();g.rect(x-w*.36,y2,w*.72,y1-y2);bodyFill(g,y2,y1);glowStroke(g,'61,255,154',1.2,8);
+    let base=y2,r=w*.36;
+    for(let k=0;k<6;k++){g.beginPath();g.moveTo(x-r,base);g.arc(x,base,r,Math.PI,0);g.closePath();
+      const gr=g.createLinearGradient(0,base-r,0,base);gr.addColorStop(0,'#d7f7e6');gr.addColorStop(1,'#3a6b57');g.fillStyle=gr;g.fill();glowStroke(g,'61,255,154',1,8);
+      for(let a=0;a<5;a++){const ang=Math.PI+(a+.5)*Math.PI/5;const tx=x+Math.cos(ang)*r*.72,ty=base+Math.sin(ang)*r*.72;g.beginPath();g.moveTo(tx,ty-3);g.lineTo(tx-2,ty+2);g.lineTo(tx+2,ty+2);g.closePath();g.fillStyle='#030d09';g.fill()}
+      base-=r*.42;r*=.8}
+    g.beginPath();g.moveTo(x-2,base+2);g.lineTo(x,GY-h);g.lineTo(x+2,base+2);g.fillStyle='#e9f5ee';g.fill();
+  }
+  // --- Brooklyn Bridge: gothic double-arch towers, catenary cables, diagonal stays
+  function bridge(g,x0,x1,th){
+    const span=x1-x0,deck=GY+H*.03,ta=x0+span*.24,tb=x0+span*.76,tw=Math.max(14,span*.055),top=deck-th;
+    // cables
+    g.save();g.strokeStyle='rgba(69,217,255,.85)';g.lineWidth=1.4;g.shadowColor='rgba(69,217,255,.8)';g.shadowBlur=6;
+    const cab=(xa,ya,xb,yb,sag)=>{g.beginPath();g.moveTo(xa,ya);g.quadraticCurveTo((xa+xb)/2,Math.max(ya,yb)+sag,xb,yb);g.stroke()};
+    [-tw*.3,tw*.3].forEach(o=>{cab(ta+o,top+4,tb+o,top+4,(deck-top)*.95);cab(x0-span*.1,deck,ta+o,top+4,-(deck-top)*.2);cab(tb+o,top+4,x1+span*.1,deck,-(deck-top)*.2)});
+    g.restore();
+    // suspenders
+    g.strokeStyle='rgba(69,217,255,.35)';g.lineWidth=.8;
+    for(let x=ta+tw;x<tb-tw;x+=7){const t=(x-ta)/(tb-ta);const cy=(1-t)*(1-t)*(top+4)+2*(1-t)*t*(top+4+(deck-top)*.95)+t*t*(top+4);g.beginPath();g.moveTo(x,cy);g.lineTo(x,deck);g.stroke()}
+    // signature diagonal stays fanning from each tower
+    g.strokeStyle='rgba(69,217,255,.28)';
+    [ta,tb].forEach(t=>{for(let k=1;k<=7;k++){[-1,1].forEach(d=>{g.beginPath();g.moveTo(t,top+8);g.lineTo(t+d*k*span*.035,deck);g.stroke()})}});
+    // deck
+    g.beginPath();g.rect(x0-span*.1,deck,span*1.2,4);g.fillStyle='#062433';g.fill();glowStroke(g,'69,217,255',1,8);
+    // towers
+    [ta,tb].forEach(t=>{
+      g.beginPath();g.rect(t-tw/2,top,tw,GY+H*.12-top);bodyFill(g,top,GY);
+      g.save();g.globalCompositeOperation='destination-out';
+      [-1,1].forEach(d=>{const ax=t+d*tw*.2,aw=tw*.22,ab=deck+2,at=top+(deck-top)*.28;g.beginPath();g.moveTo(ax-aw/2,ab);g.lineTo(ax-aw/2,at+aw);g.quadraticCurveTo(ax-aw/2,at,ax,at-aw*.4);g.quadraticCurveTo(ax+aw/2,at,ax+aw/2,at+aw);g.lineTo(ax+aw/2,ab);g.closePath();g.fill()});
+      g.restore();
+      g.beginPath();g.rect(t-tw/2,top,tw,GY+H*.12-top);glowStroke(g,'243,255,87',1.2,10);
+      [-1,1].forEach(d=>{const ax=t+d*tw*.2,aw=tw*.22,ab=deck+2,at=top+(deck-top)*.28;g.beginPath();g.moveTo(ax-aw/2,ab);g.lineTo(ax-aw/2,at+aw);g.quadraticCurveTo(ax-aw/2,at,ax,at-aw*.4);g.quadraticCurveTo(ax+aw/2,at,ax+aw/2,at+aw);g.lineTo(ax+aw/2,ab);glowStroke(g,'243,255,87',1,6)});
+      g.beginPath();g.rect(t-tw/2-2,top-3,tw+4,4);g.fillStyle='#f3ff57';g.fill();
+    });
+    L.deck=[x0-span*.1,x1+span*.1,deck];
+  }
+  function build(){
+    dpr=Math.min(devicePixelRatio,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;c.setTransform(dpr,0,0,dpr,0,0);
+    const m=W<760;GY=H*(m?.86:.84);const hlw=document.querySelector('.hl-wrap');if(hlw){GY=Math.min(GY,hlw.offsetTop-H*.03-26)}tw=[];traffic=[];
+    const U=m?Math.min(H*.5,330):Math.min(H*.8,640);
+    [far]=(()=>{const[o,g]=layer();skylineLayer(g,U*.42,U*.12,'#1a4aa8',null,11,.7);return[o]})();
+    [mid]=(()=>{const[o,g]=layer();skylineLayer(g,U*.55,U*.18,'#0f2f7a','rgba(120,180,255,.22)',29,.9);return[o]})();
+    const[o,g]=layer();front=o;
+    const P=m?{c:.2,w:.5,e:.82,b0:-.05,b1:1.05}:{c:.53,w:.69,e:.86,b0:.36,b1:1.06};
+    chrysler(g,W*P.c,U*.62,U*.09);
+    esb(g,W*P.e,U*.72,U*.13);
+    wtc(g,W*P.w,U*1.0,U*.15);
+    bridge(g,W*P.b0,W*P.b1,U*.28);
+    stars=[];const r=seeded(5);for(let i=0;i<(m?70:160);i++)stars.push([r()*W,r()*GY*.8,r()*1.4+.3,r()*6]);
+  }
+  function burst(){
+    const x=W*(.3+Math.random()*.7),y=H*(.08+Math.random()*.3),col=NEON[Math.floor(Math.random()*NEON.length)],n=50+Math.floor(Math.random()*40);
+    const parts=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2,s=2+Math.random()*2.6;parts.push({x,y,px:x,py:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s})}
+    fw.push({parts,life:1,col,rocket:{x,y:GY,ty:y}});
+  }
+  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5},{passive:true});
+  let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(build,120)});
+  build();
+  addEventListener('load',build);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(build);
+  let t=0;
+  function frame(){
+    t+=reduce?0:1/60;
+    // sky
+    const sg=c.createLinearGradient(0,0,0,GY);sg.addColorStop(0,'#08205a');sg.addColorStop(.5,'#123a96');sg.addColorStop(.82,'#2f5fc8');sg.addColorStop(.95,'#c9774a');sg.addColorStop(1,'#1a3f9c');
+    c.fillStyle=sg;c.fillRect(0,0,W,H);
+    stars.forEach(([x,y,r,p])=>{c.fillStyle=`rgba(230,255,240,${.35+.4*Math.sin(t*2+p)})`;c.fillRect(x,y,r,r)});
+    // fireworks
+    if(!reduce&&t>next){burst();next=t+1+Math.random()*1.6}
+    c.save();c.globalCompositeOperation='lighter';
+    fw.forEach(f=>{
+      if(f.rocket){const rk=f.rocket;rk.y-=(rk.y-rk.ty)*.09+2;c.fillStyle=`rgba(${f.col},.9)`;c.fillRect(rk.parts?0:rk.x-1,rk.y,2,8);if(rk.y-rk.ty<6)f.rocket=null;return}
+      f.life-=.012;f.parts.forEach(p=>{p.px=p.x;p.py=p.y;p.vx*=.985;p.vy=p.vy*.985+.025;p.x+=p.vx;p.y+=p.vy;
+        c.strokeStyle=`rgba(${f.col},${Math.max(0,f.life)})`;c.lineWidth=2.2;c.beginPath();c.moveTo(p.px-p.vx*4,p.py-p.vy*4);c.lineTo(p.x,p.y);c.stroke()});
+    });
+    fw=fw.filter(f=>f.life>0);c.restore();
+    // city layers with parallax depth
+    const pf=reduce?0:mx;
+    c.drawImage(far,-pf*10,0,W,H);
+    tw.forEach(([x,y,cc,p])=>{const a=.5+.5*Math.sin(t*1.5+p);c.fillStyle=`rgba(${cc},${a})`;c.fillRect(x-pf*10,y,2.2,3)});
+    c.drawImage(mid,-pf*18,0,W,H);
+    c.drawImage(front,-pf*28,0,W,H);
+    // live lights: Freedom Tower beacon, Empire State crown, bridge deck chase
+    if(L.beacon){const[bx,by]=L.beacon,a=.55+.45*Math.sin(t*3);const g=c.createRadialGradient(bx-pf*28,by,0,bx-pf*28,by,18);g.addColorStop(0,`rgba(255,255,255,${a})`);g.addColorStop(.3,`rgba(69,217,255,${a*.6})`);g.addColorStop(1,'rgba(69,217,255,0)');c.fillStyle=g;c.fillRect(bx-pf*28-18,by-18,36,36)}
+    if(L.esb){const[ex,ey,ew,eh]=L.esb,k=(Math.sin(t*.8)+1)/2;c.fillStyle=`rgba(${Math.round(180-120*k)},${Math.round(123+132*k)},${Math.round(255-101*k)},.28)`;c.fillRect(ex-ew/2-pf*28,ey,ew,eh)}
+    // Bridge traffic: cars, yellow cabs, 18-wheelers, and one emergency vehicle at a time
+    if(L.deck){
+      const[d0,d1,dy]=L.deck,k=Math.max(1,Math.min(1.6,W/900)),dt=reduce?0:1/60,off=-pf*28;
+      const SPEC={car:{len:15},cab:{len:15},truck:{len:46},police:{len:16},amb:{len:20}};
+      const lanes=[{dir:1,y:dy},{dir:-1,y:dy+3.5*k}];
+      const CAR_COLORS=['#e8eefc','#c9302c','#1b1f2a','#9aa6bd','#2a6bd8','#2f8f5b','#f0f0f0','#5a2d82'];
+      function spawn(lane,type){
+        const len=SPEC[type].len*k,x=lane.dir>0?d0-len:d1+len;
+        traffic.push({lane,type,x,len,speed:(type==='truck'?30:38+Math.random()*12)*k,col:CAR_COLORS[Math.floor(Math.random()*CAR_COLORS.length)],seed:Math.random()*9});
+      }
+      // spawn into each lane when the entry is clear
+      lanes.forEach(lane=>{
+        const inLane=traffic.filter(v=>v.lane.dir===lane.dir);
+        const last=inLane.reduce((a,v)=>!a?v:(lane.dir>0?(v.x<a.x?v:a):(v.x>a.x?v:a)),null);
+        const clear=!last||(lane.dir>0?last.x-d0>last.len+28*k:d1-last.x>last.len+28*k);
+        if(clear&&!reduce&&Math.random()<.03){
+          const emerOn=traffic.some(v=>v.type==='police'||v.type==='amb');
+          let type;
+          if(!emerOn&&t>emerNext){type=emerType?'amb':'police';emerType^=1;emerNext=t+14+Math.random()*10}
+          else{const r=Math.random();type=r<.2?'truck':r<.42?'cab':'car'}
+          spawn(lane,type);
+        }
+      });
+      // seed the bridge on first frame so it never starts empty
+      if(!traffic.length){lanes.forEach(lane=>{for(let i=0;i<5;i++){const r=Math.random(),type=r<.2?'truck':r<.42?'cab':'car';const len=SPEC[type].len*k;
+        traffic.push({lane,type,len,x:d0+(d1-d0)*((i+.3+Math.random()*.4)/5),speed:(type==='truck'?30:40)*k,col:CAR_COLORS[i%CAR_COLORS.length],seed:Math.random()*9})}})}
+      // move, keeping a safe gap behind the vehicle ahead
+      lanes.forEach(lane=>{
+        const v=traffic.filter(o=>o.lane.dir===lane.dir).sort((a,b)=>lane.dir>0?b.x-a.x:a.x-b.x);
+        v.forEach((o,i)=>{let sp=o.speed;if(i>0){const ahead=v[i-1],gap=lane.dir>0?ahead.x-ahead.len-o.x:o.x-ahead.len-ahead.x;if(gap<14*k)sp=Math.min(sp,ahead.speedNow||ahead.speed)*(gap<8*k?.6:1)}o.speedNow=sp;o.x+=sp*dt*lane.dir});
+      });
+      traffic=traffic.filter(o=>o.lane.dir>0?o.x-o.len<d1+20:o.x+o.len>d0-20);
+      const glow=(x,y,col,r)=>{const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${col},.95)`);g.addColorStop(.35,`rgba(${col},.45)`);g.addColorStop(1,`rgba(${col},0)`);c.fillStyle=g;c.fillRect(x-r,y-r,r*2,r*2)};
+      // each vehicle is drawn facing right with its nose at x=0, then mirrored for the other lane
+      function wheels(xs,y){c.fillStyle='#0a0d14';xs.forEach(x=>{c.beginPath();c.arc(x,y,1.5*k,0,7);c.fill()})}
+      function drawVehicle(o){
+        const L2=o.len,y=o.lane.y;
+        c.save();c.translate(o.x+off,y);c.scale(o.lane.dir,1);
+        if(o.type==='car'||o.type==='cab'){
+          const h=5*k,body=o.type==='cab'?'#ffcc1a':o.col;
+          c.fillStyle=body;c.beginPath();c.moveTo(-L2,-1.5*k);c.lineTo(-L2,-h*.75);c.lineTo(-L2*.72,-h*.75);c.lineTo(-L2*.6,-h*1.35);c.lineTo(-L2*.28,-h*1.35);c.lineTo(-L2*.16,-h*.75);c.lineTo(0,-h*.6);c.lineTo(0,-1.5*k);c.closePath();c.fill();
+          c.fillStyle='rgba(150,200,255,.75)';c.fillRect(-L2*.56,-h*1.25,L2*.13,h*.45);c.fillRect(-L2*.4,-h*1.25,L2*.13,h*.45);
+          if(o.type==='cab'){c.fillStyle='#111';c.fillRect(-L2*.95,-h*.62,L2*.9,.9*k);c.fillStyle='#fff8d0';c.fillRect(-L2*.5,-h*1.6,L2*.16,h*.25)}
+          wheels([-L2*.78,-L2*.22],-1.2*k);
+        } else if(o.type==='truck'){
+          const tl=L2*.74,cab=L2-tl-2*k,th=10*k;
+          const g=c.createLinearGradient(0,-th,0,0);g.addColorStop(0,'#f2f5fb');g.addColorStop(1,'#b9c3d6');
+          c.fillStyle=g;c.fillRect(-L2,-th-1.5*k,tl,th);
+          c.fillStyle='rgba(31,138,91,.9)';c.fillRect(-L2+3*k,-th*.66,tl-6*k,th*.28);
+          c.fillStyle='#3a4458';c.fillRect(-L2+tl,-3*k,2*k,1.2*k);
+          c.fillStyle='#c9302c';c.beginPath();c.moveTo(-cab,-1.5*k);c.lineTo(-cab,-th*.92);c.lineTo(-cab*.45,-th*.92);c.lineTo(0,-th*.45);c.lineTo(0,-1.5*k);c.closePath();c.fill();
+          c.fillStyle='rgba(150,200,255,.8)';c.fillRect(-cab*.4,-th*.82,cab*.3,th*.3);
+          c.fillStyle='#c7ccd6';c.fillRect(-cab*.95,-th*1.15,1*k,th*.3);
+          wheels([-L2+3*k,-L2+6.5*k,-L2+tl-6*k,-L2+tl-2.5*k,-cab*.75,-cab*.2],-1.2*k);
+        } else if(o.type==='police'){
+          const h=5*k;
+          c.fillStyle='#f4f7ff';c.fillRect(-L2,-h-1.5*k,L2,h);c.fillStyle='#1f4fd8';c.fillRect(-L2,-h*.62-1.5*k,L2,h*.3);
+          c.fillStyle='#0a1a3a';c.fillRect(-L2*.72,-h*1.55-1.5*k,L2*.45,h*.6);
+          wheels([-L2*.8,-L2*.22],-1.2*k);
+        } else if(o.type==='amb'){
+          const h=7*k;
+          c.fillStyle='#fff';c.fillRect(-L2,-h-1.5*k,L2*.78,h);c.fillRect(-L2*.22,-h*.65-1.5*k,L2*.22,h*.65);
+          c.fillStyle='#e8243a';c.fillRect(-L2,-h*.38-1.5*k,L2,h*.16);
+          c.fillRect(-L2*.62,-h*.85-1.5*k,L2*.12,h*.36);c.fillRect(-L2*.68,-h*.74-1.5*k,L2*.24,h*.14);
+          c.fillStyle='#0a1a3a';c.fillRect(-L2*.17,-h*.58-1.5*k,L2*.12,h*.22);
+          wheels([-L2*.82,-L2*.2],-1.2*k);
+        }
+        c.restore();
+        // lights, drawn in screen space so the glow is never mirrored oddly
+        const nose=o.x+off,tail=o.x+off-o.lane.dir*L2,ly=y-2.8*k;
+        c.save();c.globalCompositeOperation='lighter';
+        glow(nose,ly,'255,245,210',4*k);glow(tail,ly,'255,40,40',3*k);
+        if(o.type==='police'||o.type==='amb'){
+          const fl=Math.floor(t*(o.type==='police'?7:9)+o.seed)%2,top=y-(o.type==='amb'?9.2:8.6)*k;
+          const a=o.x+off-o.lane.dir*L2*.65,b=o.x+off-o.lane.dir*L2*.3;
+          if(o.type==='police'){glow(a,top,'255,40,60',(fl?14:5)*k);glow(b,top,'40,110,255',(fl?5:14)*k)}
+          else{glow(o.x+off-o.lane.dir*L2*.95,top,'255,40,60',(fl?13:5)*k);glow(o.x+off-o.lane.dir*L2*.25,top,fl?'255,255,255':'255,40,60',(fl?5:12)*k)}
+        }
+        c.restore();
+      }
+      lanes.forEach(lane=>traffic.filter(o=>o.lane.dir===lane.dir).forEach(drawVehicle));
+    }
+    // East River: rippling reflection
+    const ry=GY+H*.03+4;c.fillStyle='#0a2363';c.fillRect(0,ry,W,H-ry);
+    c.save();c.globalAlpha=.32;
+    for(let y=0;y<H-ry;y+=3){const src=ry-y-3;if(src<0)break;const off=Math.sin(t*2+y*.25)*(2+y*.04);c.drawImage(front,0,src*dpr,W*dpr,3*dpr,off-pf*28,ry+y,W,3)}
+    c.restore();
+    const wg=c.createLinearGradient(0,ry,0,H);wg.addColorStop(0,'rgba(6,24,70,0)');wg.addColorStop(1,'rgba(6,24,70,.85)');c.fillStyle=wg;c.fillRect(0,ry,W,H-ry);
+    if(!reduce)requestAnimationFrame(frame);
+  }
+  frame();
+})();
+
+/* ---------- VERTICAL REEL PREVIEW ---------- */
+(function(){
+  const cv=document.getElementById('reel');const c=cv.getContext('2d');
+  const words=[["FRESH","CUTS"],["HOT","FOOD"],["YOUR","BLOCK"],["BOOK","TODAY"]];
+  const cols=['#3dff9a','#b47bff','#45d9ff','#f3ff57'];
+  function fit(){const r=cv.getBoundingClientRect();cv.width=r.width*devicePixelRatio;cv.height=r.height*devicePixelRatio}
+  addEventListener('resize',fit);fit();
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let t=0;
+  function draw(){
+    const W=cv.width,H=cv.height;t+=reduce?0:1/60;
+    const i=Math.floor(t/2.2)%4, p=(t%2.2)/2.2;
+    const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'#04140d');g.addColorStop(1,'#0d4a33');c.fillStyle=g;c.fillRect(0,0,W,H);
+    // scanning light bars
+    for(let k=0;k<6;k++){c.fillStyle=cols[(i+k)%4]+'22';const y=((k*H/6)+t*H*.18)%H;c.fillRect(0,y,W,H*.02)}
+    // orb
+    c.beginPath();c.arc(W*.5,H*.38,W*.26*(0.92+0.08*Math.sin(t*4)),0,7);c.strokeStyle=cols[i];c.lineWidth=W*.012;c.shadowColor=cols[i];c.shadowBlur=W*.08;c.stroke();c.shadowBlur=0;
+    // words
+    const e=Math.min(1,p*4);c.globalAlpha=e;c.fillStyle='#e9f5ee';c.textAlign='center';
+    c.font=`800 ${W*.15}px Unbounded, Arial Black, sans-serif`;
+    c.fillText(words[i][0],W*.5,H*.66+(1-e)*W*.08);
+    c.fillStyle=cols[i];c.fillText(words[i][1],W*.5,H*.66+W*.17+(1-e)*W*.12);
+    c.globalAlpha=1;
+    // progress
+    c.fillStyle='#ffffff22';c.fillRect(W*.07,H*.88,W*.86,H*.006);c.fillStyle=cols[i];c.fillRect(W*.07,H*.88,W*.86*((t%8.8)/8.8),H*.006);
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+/* ---------- SHOP + PAY ---------- */
+(function(){
+  const g=document.getElementById('shop-grid');
+  const list=(CONFIG.products||[]).filter(p=>p&&p.title);
+  if(!list.length){
+    g.innerHTML='<div class="shop-empty"><div class="stack"><span class="mini"></span><span class="mini"></span><span class="mini"></span></div><div class="t"><b>New guides are on the way.</b><span>Step-by-step PDFs for small business owners. Ask Greenz or email us to hear when they launch.</span></div></div>';
+  } else list.forEach(p=>{
+    const a=document.createElement('article');a.className='product';
+    const c=document.createElement('div');c.className='cover';c.textContent=p.title;
+    const t=document.createElement('h3');t.textContent=p.title;
+    const d=document.createElement('p');d.textContent=p.blurb||'';
+    const row=document.createElement('div');row.className='row';
+    const pr=document.createElement('span');pr.className='price';pr.textContent=p.price||'';
+    const b=document.createElement('a');b.className='btn btn-primary';b.textContent='Buy now';
+    if(p.url){b.href=p.url;b.target='_blank';b.rel='noopener'}else{b.setAttribute('aria-disabled','true');b.textContent='Coming soon'}
+    row.append(pr,b);a.append(c,t,d,row);g.append(a);
+  });
+  document.getElementById('pay-email').textContent=CONFIG.email;
+  const btn=document.getElementById('pay-btn'),note=document.getElementById('pay-note');
+  if(CONFIG.payUrl){btn.href=CONFIG.payUrl;note.textContent='Opens a secure Stripe checkout in a new tab.'}
+  else{btn.setAttribute('aria-disabled','true');btn.textContent='Online payment coming soon';btn.removeAttribute('target');
+    btn.addEventListener('click',e=>e.preventDefault());note.textContent='Until then, pay using the instructions on your invoice.'}
+})();
+
+/* ---------- LEGAL ---------- */
+const LEGAL={
+ privacy:`<h3>Privacy notice</h3><p>Last updated October 2026.</p>
+ <h4>What we collect</h4><ul><li>Information you choose to give us: your name, business name, email or phone, and what you need.</li><li>Basic, non-identifying site statistics if analytics are enabled.</li></ul>
+ <h4>How we use it</h4><ul><li>Only to reply to you, prepare a quote and schedule your appointment.</li><li>We never sell or rent personal information.</li><li>We text or call only if you asked us to, and you can opt out at any time by replying STOP or telling us.</li></ul>
+ <h4>How we protect it</h4><p>We use reasonable administrative, technical and physical safeguards as required by New York's SHIELD Act, and we notify affected people if a breach ever occurs, as the law requires.</p>
+ <h4>Your choices</h4><p>Email ${CONFIG.email} to see, correct or delete the information we hold about you.</p>
+ <h4>Children</h4><p>This site is for business owners. We do not knowingly collect information from children under 13.</p>`,
+ terms:`<h3>Terms of use</h3>
+ <h4>Quotes and work</h4><p>Every project starts with a written quote listing price, deliverables and delivery date. Work begins only after you approve it in writing.</p>
+ <h4>Content and rights</h4><p>You confirm you have the right to any logos, photos or music you give us. We use licensed music and get signed releases from people who appear on camera.</p>
+ <h4>Honest marketing</h4><p>We will not create fake reviews or testimonials, or advertising claims you cannot support, as required by the Federal Trade Commission and New York consumer protection law.</p>
+ <h4>Payments and purchases</h4><p>Payments are processed by our payment partners (Stripe for services, and our store partner for PDF guides). We never see or store your full card number. Digital guides are delivered by email or download link right after purchase. For billing questions or refund requests, email ${CONFIG.email}.</p>
+ <h4>Information on this site</h4><p>Content and assistant replies are general information, not legal, financial or medical advice.</p>
+ <h4>Governing law</h4><p>These terms are governed by the laws of the State of New York.</p>`,
+ access:`<h3>Accessibility statement</h3><p>We want everyone to be able to use this site, including people who use screen readers, keyboards or captions. We design toward WCAG 2.1 Level AA and caption our videos.</p><p>If anything here is hard to use, email ${CONFIG.email} and we will help you directly and fix the problem.</p>`,
+ ai:`<h3>AI disclosure</h3><p>Greenz, the assistant on this site, is an automated program, not a person.</p><ul><li>It answers common questions and collects appointment requests.</li><li>It does not make final bookings, set prices or give legal, medical or financial advice.</li><li>A person, ${CONFIG.owner}, reviews and confirms every request.</li><li>Please don't share passwords, Social Security numbers, bank details or health information with it.</li></ul>`
+};
+const dlg=document.getElementById('legal');
+document.querySelectorAll('[data-legal]').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('legal-body').innerHTML=LEGAL[b.dataset.legal]+'<button class="btn btn-ghost dlg-x" type="button" id="dlgx">Close</button>';
+  document.getElementById('dlgx').onclick=()=>dlg.close();dlg.showModal();
+}));
+
+/* ---------- ANIMATED BOT ---------- */
+const ORB=`<svg viewBox="0 0 48 48" aria-hidden="true">
+ <circle class="halo" cx="24" cy="24" r="20" fill="#3dff9a" opacity=".18"/>
+ <g class="ring"><circle cx="24" cy="24" r="22" fill="none" stroke="url(#gr)" stroke-width="2" stroke-dasharray="30 10 8 10"/></g>
+ <defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3dff9a"/><stop offset=".5" stop-color="#45d9ff"/><stop offset="1" stop-color="#b47bff"/></linearGradient>
+ <radialGradient id="face" cx=".35" cy=".3"><stop offset="0" stop-color="#1b7a52"/><stop offset="1" stop-color="#062418"/></radialGradient></defs>
+ <circle cx="24" cy="24" r="17" fill="url(#face)" stroke="#3dff9a" stroke-width="1"/>
+ <rect class="eye" x="16.5" y="19" width="4" height="6" rx="2" fill="#3dff9a"/>
+ <rect class="eye" x="27.5" y="19" width="4" height="6" rx="2" fill="#3dff9a"/>
+ <rect class="mouth" x="20" y="29" width="8" height="2.4" rx="1.2" fill="#f3ff57"/>
+</svg>`;
+document.getElementById('orb-small').innerHTML=ORB;
+document.getElementById('orb-big').innerHTML=ORB.replace(/id="gr"/,'id="gr2"').replace(/url\(#gr\)/,'url(#gr2)').replace(/id="face"/,'id="face2"').replace(/url\(#face\)/,'url(#face2)');
+
+const T={
+ en:{
+  hi:`Hi, I'm Greenz, the automated assistant for ${CONFIG.business}. I can answer questions or help you request a consult with ${CONFIG.owner}.\n\nPlease don't share passwords, ID numbers or bank details here.`,
+  menu:["Request a consult","What do you offer?","How much does it cost?","Pay an invoice","Talk to a person"],
+  services:"We create promo videos, PSAs, websites and landing pages, QR code menus, and AI booking assistants for local businesses. Every project is bilingual-ready and built for phones.",
+  price:"Every project gets a free consult and a written quote before any work starts, so you always know the price up front. No surprise fees.",
+  time:"Your written quote lists the exact delivery date. Simple videos and landing pages move quickly. Bigger sites take longer, and you'll know before you agree.",
+  area:`We serve ${CONFIG.area}. Se habla español.`,
+  privacy:"We only use your details to reply and schedule. We never sell personal information. You can ask us to delete it anytime.",
+  pay:"To pay an invoice or deposit, tap \"Pay now\" in the Payments section of this page and enter the amount on your quote. Checkout is secure, and you get an email receipt. I never take card details here.",
+  human:`You can reach ${CONFIG.owner} directly at:\n${CONFIG.email}\n\nOr I can prepare a consult request for you now.`,
+  legal:"I can't give legal, medical or financial advice. For that, please speak with a licensed professional. I'm happy to help with videos, websites and booking.",
+  fallback:"I'm not sure I understood. I can help with services, pricing, timing, or requesting a consult.",
+  q_service:"Great. What do you need help with?",
+  svcs:["Promo video","PSA","Website / landing page","AI booking assistant","Not sure yet"],
+  q_name:"What's your name?",
+  q_biz:"What's the name of your business? (Type \"none\" if you're just starting.)",
+  q_contact:"Best email or phone number to confirm your appointment?",
+  bad_contact:"That doesn't look like an email or phone number. Please try again.",
+  q_when:"When works best for a 20-minute consult?",
+  whens:["Weekday morning","Weekday afternoon","Weekday evening","Weekend"],
+  q_notes:"Anything else Mr Greenz should know? (Or type \"no\".)",
+  q_consent:`Last step. To handle your request, ${CONFIG.business} will store these details and contact you about this consult only. You can opt out anytime.\n\nDo you agree?`,
+  agree:"I agree", decline:"No thanks",
+  declined:`No problem. Nothing was saved. You can still email ${CONFIG.email} anytime.`,
+  ready:"Your request is ready. Nothing is booked yet: Mr Greenz confirms every appointment personally, usually within one business day.",
+  sendit:"Email this request", copyit:"Copy request", pick:"Pick a time on the calendar",
+  sumTitle:"CONSULT REQUEST", f:["Service","Name","Business","Contact","Preferred time","Notes"],
+  again:"Start over", status:"Automated assistant · online", disc:"Automated assistant. Not legal, medical or financial advice.", ph:"Type a message…"
+ },
+ es:{
+  hi:`Hola, soy Greenz, el asistente automatizado de ${CONFIG.business}. Puedo contestar preguntas o ayudarte a pedir una consulta con ${CONFIG.owner}.\n\nPor favor no compartas contraseñas, números de identificación ni datos bancarios aquí.`,
+  menu:["Pedir una consulta","¿Qué ofrecen?","¿Cuánto cuesta?","Pagar una factura","Hablar con una persona"],
+  services:"Creamos videos promocionales, anuncios de servicio público, sitios web y páginas, menús con código QR y asistentes de citas con IA para negocios locales. Todo listo en inglés y español, hecho para el celular.",
+  price:"Cada proyecto incluye una consulta gratis y una cotización por escrito antes de empezar. Siempre sabrás el precio por adelantado. Sin cargos sorpresa.",
+  time:"Tu cotización escrita incluye la fecha exacta de entrega. Los videos y páginas sencillas son rápidos. Los sitios grandes toman más tiempo, y lo sabrás antes de aceptar.",
+  area:"Servimos el Bronx y los cinco condados de NYC.",
+  privacy:"Solo usamos tus datos para responderte y agendar. Nunca vendemos información personal. Puedes pedir que la borremos cuando quieras.",
+  pay:"Para pagar una factura o depósito, toca \"Pay now\" en la sección de Pagos de esta página y escribe el monto de tu cotización. El pago es seguro y recibes un recibo por correo. Nunca pido datos de tarjeta aquí.",
+  human:`Puedes contactar a ${CONFIG.owner} directamente en:\n${CONFIG.email}\n\nO puedo preparar tu solicitud de consulta ahora.`,
+  legal:"No puedo dar consejos legales, médicos ni financieros. Para eso, habla con un profesional con licencia. Con gusto te ayudo con videos, sitios web y citas.",
+  fallback:"No estoy seguro de haber entendido. Puedo ayudarte con servicios, precios, tiempos o pedir una consulta.",
+  q_service:"¡Perfecto! ¿Con qué necesitas ayuda?",
+  svcs:["Video promocional","Anuncio de servicio público","Sitio web / página","Asistente de citas con IA","No estoy seguro"],
+  q_name:"¿Cómo te llamas?",
+  q_biz:"¿Cómo se llama tu negocio? (Escribe \"ninguno\" si estás empezando.)",
+  q_contact:"¿Cuál es el mejor correo o teléfono para confirmar tu cita?",
+  bad_contact:"Eso no parece un correo ni un teléfono. Inténtalo otra vez.",
+  q_when:"¿Cuándo te queda mejor una consulta de 20 minutos?",
+  whens:["Mañana entre semana","Tarde entre semana","Noche entre semana","Fin de semana"],
+  q_notes:"¿Algo más que Mr Greenz deba saber? (O escribe \"no\".)",
+  q_consent:`Último paso. Para atender tu solicitud, ${CONFIG.business} guardará estos datos y te contactará solo sobre esta consulta. Puedes cancelar cuando quieras.\n\n¿Estás de acuerdo?`,
+  agree:"Acepto", decline:"No, gracias",
+  declined:`No hay problema. No se guardó nada. Puedes escribir a ${CONFIG.email} cuando quieras.`,
+  ready:"Tu solicitud está lista. Todavía no hay cita: Mr Greenz confirma cada cita personalmente, normalmente en un día hábil.",
+  sendit:"Enviar por correo", copyit:"Copiar solicitud", pick:"Elegir hora en el calendario",
+  sumTitle:"SOLICITUD DE CONSULTA", f:["Servicio","Nombre","Negocio","Contacto","Horario preferido","Notas"],
+  again:"Empezar de nuevo", status:"Asistente automatizado · en línea", disc:"Asistente automatizado. No es consejo legal, médico ni financiero.", ph:"Escribe un mensaje…"
+ }
+};
+let lang='en', step=null, data={};
+const bot=document.getElementById('bot'), log=document.getElementById('log'), chips=document.getElementById('chips'), input=document.getElementById('msg');
+const orbBig=document.getElementById('orb-big');
+
+function L(){return T[lang]}
+function add(text,who='b',cls=''){const d=document.createElement('div');d.className='msg '+who+(cls?' '+cls:'');d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+function say(text,then){
+  const ty=document.createElement('div');ty.className='msg b typing';ty.innerHTML='<i></i><i></i><i></i>';log.appendChild(ty);log.scrollTop=log.scrollHeight;
+  orbBig.classList.add('talking');
+  setTimeout(()=>{ty.remove();add(text);orbBig.classList.remove('talking');then&&then()},Math.min(1100,350+text.length*6));
+}
+function setChips(list,fn){chips.innerHTML='';list.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=c;b.onclick=()=>{add(c,'u');chips.innerHTML='';fn(c,i)};chips.appendChild(b)})}
+function menu(){step=null;setChips(L().menu,(c,i)=>[startBooking,()=>say(L().services,menu),()=>say(L().price,menu),()=>say(L().pay,()=>{document.getElementById('pay').scrollIntoView({behavior:'smooth'});menu()}),()=>say(L().human,menu)][i]())}
+
+function startBooking(){data={};step='service';say(L().q_service,()=>setChips(L().svcs,(c)=>{data.service=c;ask('name')}))}
+function ask(s){step=s;chips.innerHTML='';
+  if(s==='name')say(L().q_name);
+  if(s==='biz')say(L().q_biz);
+  if(s==='contact')say(L().q_contact);
+  if(s==='when')say(L().q_when,()=>setChips(L().whens,c=>{data.when=c;ask('notes')}));
+  if(s==='notes')say(L().q_notes);
+  if(s==='consent')say(L().q_consent,()=>setChips([L().agree,L().decline],(c,i)=>i===0?finish():(data={},say(L().declined,menu))));
+  setTimeout(()=>input.focus({preventScroll:true}),50);
+}
+function finish(){
+  step=null;const f=L().f;
+  const lines=[L().sumTitle,'',`${f[0]}: ${data.service}`,`${f[1]}: ${data.name}`,`${f[2]}: ${data.biz}`,`${f[3]}: ${data.contact}`,`${f[4]}: ${data.when}`,`${f[5]}: ${data.notes}`].join('\n');
+  say(L().ready,()=>{
+    add(lines,'b','sum');
+    const row=document.createElement('div');row.style.cssText='display:flex;flex-wrap:wrap;gap:8px;align-self:flex-start';
+    const a=document.createElement('a');a.className='chip';a.style.textDecoration='none';a.textContent=L().sendit;
+    a.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent('Consult request: '+data.biz)}&body=${encodeURIComponent(lines)}`;
+    const cp=document.createElement('button');cp.type='button';cp.className='chip';cp.textContent=L().copyit;
+    cp.onclick=()=>{try{navigator.clipboard.writeText(lines).then(()=>cp.textContent='✓').catch(()=>{})}catch(e){}};
+    row.append(a,cp);
+    if(CONFIG.bookingUrl){const k=document.createElement('a');k.className='chip';k.style.textDecoration='none';k.target='_blank';k.rel='noopener';k.href=CONFIG.bookingUrl;k.textContent=L().pick;row.append(k)}
+    log.appendChild(row);log.scrollTop=log.scrollHeight;
+    setChips([L().again],()=>menu());
+  });
+}
+const has=(t,ws)=>ws.some(w=>t.includes(w));
+function understand(t){
+  t=t.toLowerCase();
+  if(has(t,['lawyer','legal advice','sue','abogado','demanda','medical','médic','medic','invest','tax','impuesto']))return say(L().legal,menu);
+  if(has(t,['book','appoint','consult','schedule','cita','consulta','agendar','reserv']))return startBooking();
+  if(has(t,['price','cost','how much','precio','cuesta','cuánto cuesta','cuanto cuesta','pagar','pay']))return say(L().price,menu);
+  if(has(t,['long','when','deliver','tarda','tiempo','entrega','fast','rápid']))return say(L().time,menu);
+  if(has(t,['video','psa','website','web','page','landing','qr','menu','bot','servic','ofrec','offer','página','anuncio']))return say(L().services,menu);
+  if(has(t,['where','area','bronx','brooklyn','queens','manhattan','staten','dónde','donde','zona']))return say(L().area,menu);
+  if(has(t,['privacy','data','privacidad','datos','delete','borrar']))return say(L().privacy,menu);
+  if(has(t,['pay','invoice','deposit','card','pagar','factura','depósito','deposito','tarjeta']))return say(L().pay,menu);
+  if(has(t,['human','person','jorge','call','email','phone','persona','llamar','correo','teléfono','telefono']))return say(L().human,menu);
+  if(has(t,['hola','buenos','buenas'])&&lang==='en'){setLang('es');return}
+  if(has(t,['hi','hello','hey','yo']))return say(L().hi.split('\n')[0],menu);
+  say(L().fallback,menu);
+}
+document.getElementById('form').addEventListener('submit',e=>{
+  e.preventDefault();const v=input.value.trim();if(!v)return;input.value='';add(v,'u');chips.innerHTML='';
+  const clean=v.slice(0,300);
+  if(step==='name'){data.name=clean;return ask('biz')}
+  if(step==='biz'){data.biz=clean;return ask('contact')}
+  if(step==='contact'){
+    const ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(clean)||clean.replace(/\D/g,'').length>=10;
+    if(!ok)return say(L().bad_contact);data.contact=clean;return ask('when')}
+  if(step==='when'){data.when=clean;return ask('notes')}
+  if(step==='notes'){data.notes=clean;return ask('consent')}
+  if(step==='consent'){return has(clean.toLowerCase(),['yes','agree','si','sí','acepto','ok'])?finish():(data={},say(L().declined,menu))}
+  understand(clean);
+});
+function setLang(l){lang=l;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  document.getElementById('status').textContent=L().status;document.getElementById('disc').textContent=L().disc;input.placeholder=L().ph;
+  data={};say(L().hi,menu)}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{if(lang!==b.dataset.lang){log.innerHTML='';setLang(b.dataset.lang)}}));
+let opened=false;
+function openBot(mode){bot.hidden=false;document.getElementById('launch').hidden=true;
+  if(!opened){opened=true;say(L().hi,()=>{mode==='book'?startBooking():menu()})}else if(mode==='book'&&!step){add(L().menu[0],'u');startBooking()}
+  setTimeout(()=>input.focus({preventScroll:true}),400)}
+document.getElementById('launch').onclick=()=>openBot();
+document.querySelectorAll('[data-open-bot]').forEach(b=>b.addEventListener('click',()=>openBot(b.dataset.openBot)));
+document.getElementById('close').onclick=()=>{bot.hidden=true;document.getElementById('launch').hidden=false};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!bot.hidden){document.getElementById('close').click()}});
+</script>
+
+
+</body>
+</html>
